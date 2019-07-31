@@ -22,3 +22,6 @@ There are two hardware solutions for using RetroSpy with USB-based controllers/c
 * No wired Ethernet connection required, wireless connectivty on the same network as the display computer is required instead.
 ### Cons
 * The initial setup of the wireless networking is currently a highly manual error prone process.
+
+## Make Your Choice
+Click [here](https://github.com/zoggins/RetroSpy/wiki/Beaglebone-Black-Getting-Started) for Option 1 or Click [here](https://github.com/zoggins/RetroSpy/wiki/Beaglebone-Green-Wireless-Gettting-Started) for Option 2.
