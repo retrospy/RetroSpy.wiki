@@ -5,9 +5,9 @@
 * PlayStation Classic
 
 # Known Issues
-* Memory cards and the Xbox communicator are not currently supported for Xbox.
+* Memory cards and the Xbox Communicator are not currently supported for original Xbox on the controller being spied on.
 * Xbox currently requires RetroSpy to be closed and reopened after loading a game from the dashboard.
-* Xbox 360 requires a specific startup sequence to correctly work.
+* Xbox 360 requires a specific startup sequence to correctly work, which is outlined later.
 
 # Choosing Your Hardware
 There are two hardware solutions for using RetroSpy with USB-based controllers/consoles.  Each has its own pros and cons.
