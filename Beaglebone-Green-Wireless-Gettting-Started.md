@@ -9,9 +9,9 @@
 
 # Step 2: Install the latest RetroSpy OS image
 
-# Step 3:  Hook everything up
+# Step 3:  Setup WiFi
 
-# Step 4:  Setup WiFi
+# Step 4:  Hook everything up
 
 # Step 5: Find your IP
 
