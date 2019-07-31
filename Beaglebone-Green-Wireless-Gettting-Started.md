@@ -13,6 +13,6 @@
 
 # Step 4: Find your IP
 
-# Step 5a: Starting up RetroSpy (not for Xbox 360) 
+# Step 5a: Starting up RetroSpy
 
 # Step 5b: Startup up RetroSpy for Xbox 360
