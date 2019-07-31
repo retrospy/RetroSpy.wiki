@@ -1,1 +1,24 @@
-A starting point.
+# Supported Consoles
+* Microsoft Xbox
+* Microsoft Xbox 360
+* Nintendo Switch
+* PlayStation Classic
+
+# Known Issues
+* Memory cards and the Xbox communicator are not currently supported for Xbox.
+* Xbox currently requires RetroSpy to be closed and reopened after loading a game from the dashboard.
+* Xbox 360 requires a specific startup sequence to correctly work.
+
+# Choosing Your Hardware
+There are two hardware solutions for using RetroSpy with USB-based controllers/consoles.  Each has its own pros and cons.
+## Option 1: Beaglebone Black
+### Pros 
+* Requires no additional configuration once the firmware is loaded.
+### Cons
+* Requires a wired ethernet connection on the same network as the display computer.
+
+## Option 2: Beaglebone Green Wireless
+### Pros
+* No wired Ethernet connection required, wireless connectivty on the same network as the display computer is required instead.
+### Cons
+* The initial setup of the wireless networking is currently a highly manual error prone process.
