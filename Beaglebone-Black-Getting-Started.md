@@ -11,6 +11,5 @@
 
 # Step 3: Find your IP
 
-# Step 4a: Starting up RetroSpy
-
-# Step 4b: Startup up RetroSpy for Xbox 360
+# Step 4: Starting up RetroSpy for Switch
+Each system currently has its own quirks, due to the fact that I cobbled all this together in a week.  So follow the links to the system you are trying to startup: [Nintendo Switch](https://github.com/zoggins/RetroSpy/wiki/Starting-up-RetroSpy-for-Switch), [PlayStation Classic](https://github.com/zoggins/RetroSpy/wiki/Starting-up-RetroSpy-for-PlayStation-Classic), [Microsoft Xbox 360](https://github.com/zoggins/RetroSpy/wiki/Starting-up-RetroSpy-for-Xbox-360) or [Microsoft Xbox](https://github.com/zoggins/RetroSpy/wiki/Starting-up-RetroSpy-for-Xbox).
