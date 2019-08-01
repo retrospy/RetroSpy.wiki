@@ -13,6 +13,8 @@ Download the lastest RetroSpy image from [here](https://github.com/zoggins/Retro
 
 ## Step 1b: Install SD card programming utility
 Download and install [Etcher](https://etcher.io/).
+![](https://github.com/zoggins/RetroSpy/blob/master/docs/tutorial-images/download-etcher.png)
+![](https://github.com/zoggins/RetroSpy/blob/master/docs/tutorial-images/install-etcher.png)
 
 ## Step 1c: Connect SD card to your computer
 Use your computer's SD slot or a USB adapter to connect the SD card to your computer.
