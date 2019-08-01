@@ -53,7 +53,7 @@ If ping doesn't work we will need to find the IP another way.  If you have anoth
 
 ![](https://github.com/zoggins/RetroSpy/blob/master/docs/tutorial-images/ipscanner.png)
 
-If you cannot find it in the scan then we will have to find another way, which I haven't yet thoughts of.  Please reach out if neither of these methods work.
+If you cannot find it in the scan then we will have to find another way, but I am hoping these two methods are sufficient.  Feel free to reach out to me if you still cannot find the IP of your board on your network.
 
 Regardless of how you found it, note the current IP of the board.  
 
