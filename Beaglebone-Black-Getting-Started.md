@@ -43,17 +43,17 @@ If you don’t remove the microSD card the next time you boot your BeagleBone Bl
 
 # Step 3: Find your IP
 
-Theroretically your board should be broadcasting itself as beaglebone.local on your network, but it seems somewhat flakey.  You can test whether its reachable by opening cmd in windows and pinging the hostname.
+Unfortunately finding the IP of your board is more art than science. Theoretically, the board should be broadcasting itself as beaglebone.local on your network, but it seems somewhat flakey.  You can test whether its reachable by opening cmd in windows and pinging the hostname.
 
-TODO: Pic of pinging beaglebone.local
+![](https://github.com/zoggins/RetroSpy/blob/master/docs/tutorial-images/ping.png)
 
-If ping doesn't work we will need to find the IP.  If you have a means to figure it out go for it, otherwise download and install [Angry IP Scanner](https://angryip.org/download/#windows).  Once installed open the program and start a scan.  In the scan results you are looking for the IP associated with beaglebone.local.
+If ping doesn't work we will need to find the IP another way.  If you have another means to figure it out, like finding it via your router, go for it.  Otherwise download and install [Angry IP Scanner](https://angryip.org/download/#windows).  Once installed open the program and start a scan.  In the scan results you are looking for the IP associated with beaglebone.local.
 
 TODO: Pic of IP scanner
 
 Regardless of how you found it, note the current IP of the board.  
 
-NOTE: Routers tend to reassign the same IP for the same device between reboots, but this is a step you may have to repeat in the future if your router assigns a different IP to the board.
+**NOTE**: Routers tend to reassign the same IP for the same device between reboots, but this is a step you may have to repeat in the future if your router assigns a different IP to the board.
 
 # Step 4: Starting up RetroSpy
 Each system currently has its own quirks (due to the fact that I cobbled all this together in about a week).  So follow the links to the system you are trying to spy on: [Nintendo Switch](https://github.com/zoggins/RetroSpy/wiki/Starting-up-RetroSpy-for-Switch), [PlayStation Classic](https://github.com/zoggins/RetroSpy/wiki/Starting-up-RetroSpy-for-PlayStation-Classic), [Microsoft Xbox 360](https://github.com/zoggins/RetroSpy/wiki/Starting-up-RetroSpy-for-Xbox-360) or [Microsoft Xbox](https://github.com/zoggins/RetroSpy/wiki/Starting-up-RetroSpy-for-Xbox).
