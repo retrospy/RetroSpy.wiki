@@ -51,7 +51,9 @@ If ping doesn't work we will need to find the IP.  If you have a means to figure
 
 TODO: Pic of IP scanner
 
-Either way, note the IP of the board.  Routers tend to reassign the same IP for the same device between reboots, but this is a step you may have to repeat in the future if your router assigns a different IP to the board.
+Regardless of how you found it, note the current IP of the board.  
+
+NOTE: Routers tend to reassign the same IP for the same device between reboots, but this is a step you may have to repeat in the future if your router assigns a different IP to the board.
 
 # Step 4: Starting up RetroSpy
 Each system currently has its own quirks (due to the fact that I cobbled all this together in about a week).  So follow the links to the system you are trying to spy on: [Nintendo Switch](https://github.com/zoggins/RetroSpy/wiki/Starting-up-RetroSpy-for-Switch), [PlayStation Classic](https://github.com/zoggins/RetroSpy/wiki/Starting-up-RetroSpy-for-PlayStation-Classic), [Microsoft Xbox 360](https://github.com/zoggins/RetroSpy/wiki/Starting-up-RetroSpy-for-Xbox-360) or [Microsoft Xbox](https://github.com/zoggins/RetroSpy/wiki/Starting-up-RetroSpy-for-Xbox).
