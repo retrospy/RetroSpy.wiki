@@ -7,6 +7,8 @@
 
 # Step 1: Install the latest RetroSpy OS image
 
+1. Test
+
 # Step 2:  Hook everything up
 
 # Step 3: Find your IP
