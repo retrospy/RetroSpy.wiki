@@ -26,4 +26,5 @@ There are two hardware solutions for using RetroSpy with USB-based controllers/c
 ## Make Your Choice
 My personal conclusion is that if you have the wired Ethernet connection go with the Beaglebone Black because it is a simpler solution, but choose what fits your situation the best. 
 
-Click [here](https://github.com/zoggins/RetroSpy/wiki/Beaglebone-Black-Getting-Started) for Option 1 or Click [here](https://github.com/zoggins/RetroSpy/wiki/Beaglebone-Green-Wireless-Gettting-Started) for Option 2.
+* Click [here](https://github.com/zoggins/RetroSpy/wiki/Beaglebone-Black-Getting-Started) for Option 1.
+* Click [here](https://github.com/zoggins/RetroSpy/wiki/Beaglebone-Green-Wireless-Gettting-Started) for Option 2.
