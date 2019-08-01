@@ -43,7 +43,9 @@ If you don’t remove the microSD card the next time you boot your BeagleBone Bl
 
 # Step 3: Find your IP
 
-Unfortunately finding the IP of your board is more art than science. Theoretically, the board should be broadcasting itself as beaglebone.local on your network, but it seems somewhat flakey.  You can test whether its reachable by opening cmd in windows and pinging the hostname, by running: ping -4 beaglebone.local
+Unfortunately finding the IP of your board is more art than science. Theoretically, the board should be broadcasting itself as beaglebone.local on your network, but it seems somewhat flakey.  You can test whether its reachable by opening cmd in windows and pinging the hostname, by running: 
+
+> ping -4 beaglebone.local
 
 ![](https://github.com/zoggins/RetroSpy/blob/master/docs/tutorial-images/ping.png)
 
