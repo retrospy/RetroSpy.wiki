@@ -2,12 +2,20 @@
 * [BeagleBone Black Rev C (4G) Single Board Computer Development Board](https://amzn.to/2STs3SX)
 * [USB Y Cable for External Hard Drive - USB A to mini B](https://amzn.to/2SY3hB5)
 * [MicroSD Card >= 4GB](https://amzn.to/2YHvotK)
+* MicroSD Card Reader of some kind, like [this](https://amzn.to/31aNj9I)
 * (May Be Necessary) [1 or 2 USB Extension Cables](https://amzn.to/2YxBxZj)
 * (Optional) [BeagleBone Black Transparent Case](https://amzn.to/2LS7sh2)
 
 # Step 1: Install the latest RetroSpy OS image
 
-1. Test
+## Step 1a: Download the latest software image
+Download the lastest RetroSpy image from [here](https://github.com/zoggins/RetroSpy/releases/latest).  The file you download will have an .img.xz extension. This is a compressed sector-by-sector image of the SD card.
+
+## Step 1b: Install SD card programming utility
+Download and install [Etcher](https://etcher.io/).
+
+## Step 1c: Connect SD card to your computer
+Use your computer's SD slot or a USB adapter to connect the SD card to your computer.
 
 # Step 2:  Hook everything up
 
