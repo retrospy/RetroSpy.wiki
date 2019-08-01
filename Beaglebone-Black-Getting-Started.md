@@ -4,6 +4,8 @@
 * [MicroSD Card >= 4GB](https://amzn.to/2YHvotK)
 * MicroSD Card Reader of some kind, like [this](https://amzn.to/31aNj9I)
 * (May Be Necessary) [1 or 2 USB Extension Cables](https://amzn.to/2YxBxZj)
+* (For original Xbox only) [USB Adapter Cable for Xbox](https://amzn.to/2LViIJr)
+* (For original Xbox only) [Xbox Controller to PC USB Adapter Cable](https://amzn.to/2YFsJAo)
 * (Optional) [BeagleBone Black Transparent Case](https://amzn.to/2LS7sh2)
 
 # Step 1: Install the latest RetroSpy OS image
