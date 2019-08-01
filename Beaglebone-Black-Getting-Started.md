@@ -51,7 +51,7 @@ Unfortunately finding the IP of your board is more art than science. Theoretical
 
 If ping doesn't work we will need to find the IP another way.  If you have another means to figure it out, like finding it via your router, go for it.  Otherwise download and install [Angry IP Scanner](https://angryip.org/download/#windows).  Once installed open the program and start a scan.  In the scan results you are looking for the IP associated with beaglebone.local.
 
-TODO: Pic of IP scanner
+![](https://github.com/zoggins/RetroSpy/blob/master/docs/tutorial-images/ipscanner.png)
 
 Regardless of how you found it, note the current IP of the board.  
 
