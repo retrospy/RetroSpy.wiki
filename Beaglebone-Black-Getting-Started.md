@@ -53,6 +53,8 @@ If ping doesn't work we will need to find the IP another way.  If you have anoth
 
 ![](https://github.com/zoggins/RetroSpy/blob/master/docs/tutorial-images/ipscanner.png)
 
+If you cannot find it in the scan then we will have to find another way, which I haven't yet thoughts of.  Please reach out if neither of these methods work.
+
 Regardless of how you found it, note the current IP of the board.  
 
 **NOTE**: Routers tend to reassign the same IP for the same device between reboots, but this is a step you may have to repeat in the future if your router assigns a different IP to the board.
