@@ -37,7 +37,7 @@ Eject the newly programmed SD card.
 ## Step 2f: Boot your board off of the SD card
 Insert the SD card into your powered-down board, hold down the USER/BOOT button and apply power via the USB cable that came with the board.  You should continue to hold the USER/BOOT button for 5 to 7 seconds and then release it.  The USR LEDs blink during this process.  Flashing can take about 30 to 40 minutes. When this process is finished, all four USR LEDs will be off.
 
-![](https://github.com/zoggins/RetroSpy/blob/master/docs/tutorial-images/466788.image1.jpg)
+![](https://github.com/zoggins/RetroSpy/blob/master/docs/tutorial-images/user-boot-green.png)
 
 ## Step 2g: Unplug your board
 
