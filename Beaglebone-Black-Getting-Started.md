@@ -4,6 +4,7 @@
 * [MicroSD Card >= 4GB](https://amzn.to/2YHvotK)
 * MicroSD Card Reader of some kind, like [this](https://amzn.to/31aNj9I)
 * (May Be Necessary) [1 or 2 USB Extension Cables](https://amzn.to/2YxBxZj)
+* (May Be Necessary) [Ethernet cable](https://amzn.to/2Zpo3fq)
 * (For original Xbox only) [USB Adapter Cable for Xbox](https://amzn.to/2LViIJr)
 * (For original Xbox only) [Xbox Controller to PC USB Adapter Cable](https://amzn.to/2YFsJAo)
 * (Optional) [BeagleBone Black Transparent Case](https://amzn.to/2LS7sh2)
@@ -40,6 +41,19 @@ Insert the SD card into your powered-down board, hold down the USER/BOOT button 
 If you don’t remove the microSD card the next time you boot your BeagleBone Black, or if you remove the microSD card while the flashing process is occurring, your eMMC memory can get corrupted and your BeagleBone Black won’t boot. If the card does become corrupt, you have to repeat this process to flash your BeagleBone’s eMMC memory properly.
 
 # Step 2:  Hook everything up
+
+Hook everything up according to the picture below.
+
+![](https://github.com/zoggins/RetroSpy/blob/master/docs/tutorial-images/black_hookup.png)
+
+### A. Power 
+This can be a USB port on your computer or a wall plug like a cell phone charger.
+
+### B. Console
+
+### C. Controller
+
+### D. Ethernet
 
 # Step 3: Find your IP
 
