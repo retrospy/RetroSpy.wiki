@@ -10,6 +10,10 @@
 
 # Step 1: Install the antenna
 
+The "plugs" are really tiny, but press the antenna into the connectors on your board.
+
+![](https://github.com/zoggins/RetroSpy/blob/master/docs/tutorial-images/antenna.png)
+
 # Step 2: Install the latest RetroSpy OS image
 
 ## Step 2a: Download the latest software image
@@ -44,6 +48,17 @@ If you don’t remove the microSD card the next time you boot your BeagleBone Bl
 # Step 3:  Setup WiFi
 
 # Step 4:  Hook everything up
+
+Hook everything up according to the picture below.
+
+![](https://github.com/zoggins/RetroSpy/blob/master/docs/tutorial-images/green_hookup.png)
+
+### A. Power 
+This can be a USB port on your computer or a wall plug like a cell phone charger.
+
+### B. Console
+
+### C. Controller
 
 # Step 5: Find your IP
 
