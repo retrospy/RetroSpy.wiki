@@ -60,5 +60,72 @@ This can be a USB port on your computer or a wall plug like a cell phone charger
 
 # Step 4:  Setup WiFi & Find your IP
 
+## Step 4a: Install PuTTY on a PC with a wireless network card
+
+Download and install [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) on your PC.  The machine does not have to be your streaming PC, but it does need a wireless network card.
+
+## Step 4b: Connect to the Beaglbone's wireless AP
+
+The network will be named something like `BeagleBone-XXXX` and the connection password is `BeagleBone` without the quotes.
+
+TODO: Add picture
+
+## Step 4c: SSH into your board
+
+Open PuTTY and enter `192.168.8.1` into the hostname text box.  Hit the `Connect` button.  Use the username `debian` and password `temppwd`.
+
+TODO: Add picture
+
+## (Optional) Step 4d: Change debian's password
+
+Once logged in, execute `passwd` and change the default password.
+
+## Step 4e: Setup Wifi with connman
+
+Execute `connmanctl` at the prompt.
+
+First scan for any wifi technologies:
+
+`# connmanctl> scan wifi`
+
+To list services:
+
+```
+# connmanctl> services
+MyNetwork               wifi_dc85de828967_68756773616d_managed_psk
+OtherNET                wifi_dc85de828967_38303944616e69656c73_managed_psk
+AnotherOne              wifi_dc85de828967_3257495245363836_managed_wep
+FourthNetwork           wifi_dc85de828967_4d7572706879_managed_wep
+AnOpenNetwork           wifi_dc85de828967_4d6568657272696e_managed_none
+```
+
+Now you need to register the agent to handle user requests. The command is:
+
+`# connmanctl> agent on`
+
+You now need to connect to one of the services.  To do this easily, just use tab completion for the wifi_ service.  If you were connecting to OtherNET in the example above you would type:
+
+`# connmanctl> connect wifi_dc85de828967_38303944616e69656c73_managed_psk`
+
+The agent will then ask you to provide any information the daemon needs to complete the connection.  The information requested will vary depending on the type of network you are connecting to.  The agent will also print additional data about the information it needs as shown in the example below.
+
+``` 
+Agent RequestInput wifi_dc85de828967_38303944616e69656c73_managed_psk
+   Passphrase = [ Type=psk, Requirement=mandatory ]
+   Passphrase?
+```
+
+Provide the information requested, in this example the passphrase, and then type:
+
+`# connmanctl> quit`
+
+## Step 4f: Find your IP
+
+After quiting `connmanctl` give the board a minute to connect to your wifi.  After waiting a little bit, execute `ifconfig` at the command prompt.  You will see output like this:
+
+#TODO output of ifconfig
+
+What we are after is the IP of wlan0, which in the above example is XXX.XXX.XXX.XXX. If you see an IP starting with 169 something has gone wrong and you may have to reboot your board and return to find the real IP.
+
 # Step 5: Starting up RetroSpy
 Each system currently has its own quirks (due to the fact that I cobbled all this together in about a week).  So follow the links to the system you are trying to spy on: [Nintendo Switch](https://github.com/zoggins/RetroSpy/wiki/Starting-up-RetroSpy-for-Switch), [PlayStation Classic](https://github.com/zoggins/RetroSpy/wiki/Starting-up-RetroSpy-for-PlayStation-Classic), [Microsoft Xbox 360](https://github.com/zoggins/RetroSpy/wiki/Starting-up-RetroSpy-for-Xbox-360) or [Microsoft Xbox](https://github.com/zoggins/RetroSpy/wiki/Starting-up-RetroSpy-for-Xbox).
