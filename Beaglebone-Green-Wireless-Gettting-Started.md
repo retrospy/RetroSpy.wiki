@@ -45,9 +45,7 @@ Insert the SD card into your powered-down board, hold down the USER/BOOT button 
 
 If you don’t remove the microSD card the next time you boot your BeagleBone Black, or if you remove the microSD card while the flashing process is occurring, your eMMC memory can get corrupted and your BeagleBone Black won’t boot. If the card does become corrupt, you have to repeat this process to flash your BeagleBone’s eMMC memory properly.
 
-# Step 3:  Setup WiFi & Find your IP
-
-# Step 4:  Hook everything up
+# Step 3:  Hook everything up
 
 Hook everything up according to the picture below.
 
@@ -60,5 +58,7 @@ This can be a USB port on your computer or a wall plug like a cell phone charger
 
 ### C. Controller
 
-# Step 6: Starting up RetroSpy
+# Step 4:  Setup WiFi & Find your IP
+
+# Step 5: Starting up RetroSpy
 Each system currently has its own quirks (due to the fact that I cobbled all this together in about a week).  So follow the links to the system you are trying to spy on: [Nintendo Switch](https://github.com/zoggins/RetroSpy/wiki/Starting-up-RetroSpy-for-Switch), [PlayStation Classic](https://github.com/zoggins/RetroSpy/wiki/Starting-up-RetroSpy-for-PlayStation-Classic), [Microsoft Xbox 360](https://github.com/zoggins/RetroSpy/wiki/Starting-up-RetroSpy-for-Xbox-360) or [Microsoft Xbox](https://github.com/zoggins/RetroSpy/wiki/Starting-up-RetroSpy-for-Xbox).
