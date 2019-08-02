@@ -68,13 +68,13 @@ Download and install [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/
 
 The network will be named something like `BeagleBone-XXXX` and the connection password is `BeagleBone` without the quotes.
 
-TODO: Add picture
+![](https://github.com/zoggins/RetroSpy/blob/master/docs/tutorial-images/BeagleBoneConnect.png)
 
 ## Step 4c: SSH into your board
 
-Open PuTTY and enter `192.168.8.1` into the hostname text box.  Hit the `Connect` button.  Use the username `debian` and password `temppwd`.
+Open PuTTY and enter `192.168.8.1` into the hostname text box.  Hit the `Open` button.  Use the username `debian` and password `temppwd` when prompted.
 
-TODO: Add picture
+![](https://github.com/zoggins/RetroSpy/blob/master/docs/tutorial-images/puttywireless.PNG)
 
 ## (Optional) Step 4d: Change debian's password
 
@@ -123,9 +123,37 @@ Provide the information requested, in this example the passphrase, and then type
 
 After quiting `connmanctl` give the board a minute to connect to your wifi.  After waiting a little bit, execute `ifconfig` at the command prompt.  You will see output like this:
 
-#TODO output of ifconfig
+```
+debian@beaglebone:~$ ifconfig
+SoftAp0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 192.168.8.1  netmask 255.255.255.0  broadcast 192.168.8.255
+        inet6 fe80::7a04:73ff:fe4c:6c5a  prefixlen 64  scopeid 0x20<link>
+        ether 78:04:73:4c:6c:5a  txqueuelen 1000  (Ethernet)
+        RX packets 3824  bytes 403093 (393.6 KiB)
+        RX errors 0  dropped 2  overruns 0  frame 0
+        TX packets 2551  bytes 482604 (471.2 KiB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
 
-What we are after is the IP of wlan0, which in the above example is XXX.XXX.XXX.XXX. If you don't see an IP yet, give it some time and execute `ifconfig` again.  If you see an IP starting with 169 something has gone wrong and you may have to reboot your board and return to this step find the real IP.  You should not have to repeat Step 4e ever again, unless your wireless network name or password changes.
+lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
+        inet 127.0.0.1  netmask 255.0.0.0
+        inet6 ::1  prefixlen 128  scopeid 0x10<host>
+        loop  txqueuelen 1000  (Local Loopback)
+        RX packets 2880  bytes 197440 (192.8 KiB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 2880  bytes 197440 (192.8 KiB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+wlan0: flags=-28605<UP,BROADCAST,RUNNING,MULTICAST,DYNAMIC>  mtu 1500
+        inet 192.168.1.106  netmask 255.255.255.0  broadcast 192.168.1.255
+        inet6 fe80::e1c:57ff:fea8:55b4  prefixlen 64  scopeid 0x20<link>
+        ether 0c:1c:57:a8:55:b4  txqueuelen 1000  (Ethernet)
+        RX packets 304  bytes 85262 (83.2 KiB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 306  bytes 73614 (71.8 KiB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+```
+
+What we are after is the IP of wlan0, which in the above example is 192.168.1.106. If you don't see an IP yet, give it some time and execute `ifconfig` again.  If you see an IP starting with 169 something has gone wrong and you may have to reboot your board and return to this step find the real IP.  You should not have to repeat Step 4e ever again, unless your wireless network name or password changes.
 
 # Step 5: Starting up RetroSpy
 Each system currently has its own quirks (due to the fact that I cobbled all this together in about a week).  So follow the links to the system you are trying to spy on: [Nintendo Switch](https://github.com/zoggins/RetroSpy/wiki/Starting-up-RetroSpy-for-Switch), [PlayStation Classic](https://github.com/zoggins/RetroSpy/wiki/Starting-up-RetroSpy-for-PlayStation-Classic), [Microsoft Xbox 360](https://github.com/zoggins/RetroSpy/wiki/Starting-up-RetroSpy-for-Xbox-360) or [Microsoft Xbox](https://github.com/zoggins/RetroSpy/wiki/Starting-up-RetroSpy-for-Xbox).
