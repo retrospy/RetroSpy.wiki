@@ -125,7 +125,7 @@ After quiting `connmanctl` give the board a minute to connect to your wifi.  Aft
 
 #TODO output of ifconfig
 
-What we are after is the IP of wlan0, which in the above example is XXX.XXX.XXX.XXX. If you see an IP starting with 169 something has gone wrong and you may have to reboot your board and return to find the real IP.
+What we are after is the IP of wlan0, which in the above example is XXX.XXX.XXX.XXX. If you see an IP starting with 169 something has gone wrong and you may have to reboot your board and return to this step find the real IP.  You should not have to repeat Step 4e ever again, unless your wireless network name or password changes.
 
 # Step 5: Starting up RetroSpy
 Each system currently has its own quirks (due to the fact that I cobbled all this together in about a week).  So follow the links to the system you are trying to spy on: [Nintendo Switch](https://github.com/zoggins/RetroSpy/wiki/Starting-up-RetroSpy-for-Switch), [PlayStation Classic](https://github.com/zoggins/RetroSpy/wiki/Starting-up-RetroSpy-for-PlayStation-Classic), [Microsoft Xbox 360](https://github.com/zoggins/RetroSpy/wiki/Starting-up-RetroSpy-for-Xbox-360) or [Microsoft Xbox](https://github.com/zoggins/RetroSpy/wiki/Starting-up-RetroSpy-for-Xbox).
