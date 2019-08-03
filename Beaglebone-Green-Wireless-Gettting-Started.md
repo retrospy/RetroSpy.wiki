@@ -62,7 +62,7 @@ This can be a USB port on your computer or a wall plug like a cell phone charger
 
 ## Step 4a: Install PuTTY on a PC with a wireless network card
 
-Download and install [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) on your PC.  The machine does not have to be your streaming PC, but it does need a wireless network card.
+Download and install [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) on your PC.  The machine does not have to be your streaming PC, but it does need a wireless network card.  This could also be done via an SSH client on a smart phone.
 
 ## Step 4b: Connect to the Beaglbone's wireless AP
 
