@@ -155,5 +155,9 @@ wlan0: flags=-28605<UP,BROADCAST,RUNNING,MULTICAST,DYNAMIC>  mtu 1500
 
 What we are after is the IP of wlan0, which in the above example is 192.168.1.106. If you don't see an IP yet, give it some time and execute `ifconfig` again.  If you see an IP starting with 169 something has gone wrong and you may have to reboot your board and return to this step find the real IP.  You should not have to repeat Step 4e ever again, unless your wireless network name or password changes.
 
+## Step 4g: Disconnect from BeagleBone-XXX
+
+Don't forget to disconnect from the BeagleBone's AP.  It will technically act as a wwireless router, but its not a very good one.
+
 # Step 5: Starting up RetroSpy
 Each system currently has its own quirks (due to the fact that I cobbled all this together in about a week).  So follow the links to the system you are trying to spy on: [Nintendo Switch](https://github.com/zoggins/RetroSpy/wiki/Starting-up-RetroSpy-for-Switch), [PlayStation Classic](https://github.com/zoggins/RetroSpy/wiki/Starting-up-RetroSpy-for-PlayStation-Classic), [Microsoft Xbox 360](https://github.com/zoggins/RetroSpy/wiki/Starting-up-RetroSpy-for-Xbox-360) or [Microsoft Xbox](https://github.com/zoggins/RetroSpy/wiki/Starting-up-RetroSpy-for-Xbox).
