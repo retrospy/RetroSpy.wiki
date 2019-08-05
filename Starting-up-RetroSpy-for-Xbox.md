@@ -2,6 +2,8 @@
 
 * When launching a game via the dashboard you will need to close and reopen the RetroSpy app before the controller will function within the game.  There is some form of disconnect event between the dashboard and game that I haven't managed to handle correctly yet.
 
+* Memory cards and the Xbox Communicator will not work on the controller being spied on.
+
 # Step 1: Download the latest RetroSpy
 Download the lastest `RetroSpy-release.zip` from [here](https://github.com/zoggins/RetroSpy/releases/latest).  Once downloaded, unzip the archive anywhere on your computer.
 
