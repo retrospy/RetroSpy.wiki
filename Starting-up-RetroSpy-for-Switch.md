@@ -10,5 +10,15 @@ This is only necessary if using a Wireless Pro controller plugged in via USB.  I
 Download the lastest `RetroSpy-release.zip` from [here](https://github.com/zoggins/RetroSpy/releases/latest).  Once downloaded, unzip the archive anywhere on your computer.
 
 # Step 2: Start RetroSpy
+Open RetroSpy.exe.
+
+TODO: Picture
 
 # Step 3: Connect to your board
+1. Select `Nintendo Switch` from the dropdown box.
+2. Enter your board's IP in the `hostname` field.
+3. Hit `Connect`
+4. Wait a second for everything to connect.
+5. Success!
+
+TODO: Picture
