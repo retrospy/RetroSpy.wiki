@@ -1,5 +1,3 @@
-# Known Issues
-
 # Step 0: Enable Pro Controller Wired Communication
 
 This is only necessary if using a Wireless Pro controller plugged in via USB.  If you are using a standard wired controller, like a Pokken Tournament controller, this is not necessary.  If necessary, follow these steps:
