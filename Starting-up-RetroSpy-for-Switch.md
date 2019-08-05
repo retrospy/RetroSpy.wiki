@@ -12,8 +12,6 @@ Download the lastest `RetroSpy-release.zip` from [here](https://github.com/zoggi
 # Step 2: Start RetroSpy
 Open RetroSpy.exe.
 
-TODO: Picture
-
 # Step 3: Connect to your board
 1. Select `Nintendo Switch` from the dropdown box.
 2. Enter your board's IP in the `hostname` field.
