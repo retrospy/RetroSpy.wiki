@@ -19,4 +19,4 @@ Open RetroSpy.exe.
 4. Wait a second for everything to connect.
 5. Success!
 
-TODO: Picture
+![](https://github.com/zoggins/RetroSpy/blob/master/docs/tutorial-images/retrospy-switch.PNG)
