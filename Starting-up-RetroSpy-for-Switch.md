@@ -7,6 +7,7 @@ This is only necessary if using a Wireless Pro controller plugged in via USB.  I
 3. Select Pro Controller Wired Communication.
 
 # Step 1: Download the latest RetroSpy
+Download the lastest `RetroSpy-release.zip` from [here](https://github.com/zoggins/RetroSpy/releases/latest).  Once downloaded, unzip the archive anywhere on your computer.
 
 # Step 2: Start RetroSpy
 
