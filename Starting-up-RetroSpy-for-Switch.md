@@ -1,3 +1,7 @@
+# Known Issues
+
+* Always be sure the orange light by the USB plug is on before starting RetroSpy.  The controller seems to like to go to sleep and RetroSpy cannot wake it up on its own.  If the light is off, just unplug the controller and plug it right back in and the light will come on.
+
 # Step 0: Enable Pro Controller Wired Communication
 
 This is only necessary if using a Wireless Pro controller plugged in via USB.  If you are using a standard wired controller, like a Pokken Tournament controller, this is not necessary.  If necessary, follow these steps:
