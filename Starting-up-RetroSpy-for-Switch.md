@@ -1,6 +1,6 @@
 # Known Issues
 
-* Non-Pro Switch controllers do not currently work.  I think I have a fix, but need to push out a new firmware.  So, they should work soon.
+* Some Non-Pro Switch controllers do not currently work.  I think I have a fix, but need to push out a new firmware.  So, they should work soon.
 
 # Step 0: Enable Pro Controller Wired Communication
 
