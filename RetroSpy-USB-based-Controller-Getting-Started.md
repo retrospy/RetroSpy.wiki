@@ -8,7 +8,7 @@
 * Memory cards and the Xbox Communicator are not currently supported for original Xbox on the controller being spied on.
 * Xbox currently requires RetroSpy to be closed and reopened after loading a game from the dashboard.
 * Xbox 360 requires a specific startup sequence to correctly work, which is outlined later.
-* Some Non-Pro Switch controllers do not currently work.  I think I have a fix, but need to push out a new firmware.  So, they should work soon.
+* Some Non-Pro Switch controllers do not seem to work 100% of the time.  Closing and restarting RetroSpy will usually get them connected if you encounter a problem.
 
 # Choosing Your Hardware
 There are two hardware solutions for using RetroSpy with USB-based controllers/consoles.  Each has its own pros and cons.
