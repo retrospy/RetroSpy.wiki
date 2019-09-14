@@ -11,7 +11,7 @@ Download the lastest `RetroSpy-release.zip` from [here](https://github.com/zoggi
 Open RetroSpy.exe.
 
 # Step 3: Connect to your board
-1. Select `Nintendo Switch` from the dropdown box.
+1. Select `Xbox 360` from the dropdown box.
 2. Enter your board's IP in the `Hostname` field.
 
 ![](https://github.com/zoggins/RetroSpy/blob/master/docs/tutorial-images/retrospy-xbox360.PNG)
