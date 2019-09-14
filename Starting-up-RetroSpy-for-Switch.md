@@ -1,6 +1,7 @@
 # Known Issues
 
-* Some Non-Pro Switch controllers do not seem to work 100% of the time. Closing and restarting RetroSpy will usually get them connected if you encounter a problem.
+* Some Non-Pro Switch controllers do not seem to work 100% of the time.  Closing and restarting RetroSpy will usually get them connected if you encounter a problem.
+* Analog stick display on 8BitDo SN30 Pro+ controllers isn't behaving correctly.  I am currently working on this.
 
 # Step 0: Enable Pro Controller Wired Communication
 
