@@ -14,7 +14,7 @@
 2. Firmware for the Arduino
 3. PC software to connect to the Arduino and display the controller
 
-\#2 is included in the release package of RetroSpy.  The firmware is located in the ``firmware`` folder and is called ``firmware.ino``.   Just run ``RetroSpy.exe`` to launch the display software.
+#2 and #3 above are included in the release package of RetroSpy. The firmware is located in the `firmware` folder and is called `firmware.ino`. Just run RetroSpy.exe to launch the display software.
 
 # Instructions
 
