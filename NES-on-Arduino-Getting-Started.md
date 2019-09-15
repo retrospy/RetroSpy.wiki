@@ -67,17 +67,19 @@ This is the most time consuming piece, especially if you have never done any wir
 |  Zp.LS  |    Not Connected    |
 |  Zp.TP  |    Not Connected    |
 
-2. Plug the controller into the controller extension cable
+2. Plug the controller into the controller extension cable.
 
-3. Plug the controller extension cable into the NES
+3. Plug the controller extension cable into the NES.
 
-4. Plug the USB cable into the Arduino
+4. Plug the USB cable into the Arduino.
 
-5. Plug the other end of hte USB cable into the display PC
+5. Plug the other end of the USB cable into the display PC.
+
+6. Power on your console.
 
 ## Software and Setup
 
-Once the wiring is done, hook everything up to your game system and computer, now for the easy part.
+Once the wiring is done and everything is hooked up to your game system and computer, now for the easy part.
 
 1. Plug in the USB cable to your Arduino and PC.
 
