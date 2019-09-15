@@ -20,7 +20,7 @@
 
 ## Wiring
 
-This is the most time consuming piece, especially if you have never done any wiring/soldering before.
+This is the most time consuming piece, especially if you have never done any wiring/soldering before.  NOTE: The images in this tutorial are for a N64, but the principle is the same for the NES.
 
 1. First you will need to cut your controller extension cable so you can splice into the wires (consider which spot in the extension cable to cut, game system side, controller side, middle)
 
