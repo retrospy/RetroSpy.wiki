@@ -3,7 +3,7 @@
 2. [USB cable](http://www.amazon.com/AmazonBasics-Hi-Speed-A-Male-B-Male-Meters/dp/B001TH7GUA/) to connect the Arduino to your computer
 3. [Neo-Geo Controller extension cable](https://www.amazon.com/Tomee-Controller-Extension-not-machine-specific/dp/B07L6FC5R3)
 2. [DB15 Male Breakout Board](https://www.amazon.com/DB15-Breakout-Connector-Pin-Male/dp/B073RGHNVD)
-3. [DB15 Male to 2 Female Splitter](http://www.l-com.com/d-sub-db15-y-splitter-adapter-db15m-db15f-db15f)
+3. [DB15 Male to 2 Female Splitter](http://www.computercableinc.com/ccinc/products.jsp?sub=y+splitter+adapters&id=9953)
 6. Wires connect to the breakout board, like [these](https://www.amazon.com/Elegoo-EL-CP-004-Multicolored-Breadboard-arduino/dp/B01EV70C78) 
 
 ## Software
