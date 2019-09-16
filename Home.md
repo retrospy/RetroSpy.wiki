@@ -18,9 +18,8 @@ A fork of [NintendoSpy](https://github.com/jaburns/NintendoSpy), RetroSpy is des
  - Sega Saturn
  - [PlayStation](https://github.com/zoggins/RetroSpy/wiki/Playstation-1-&-2-on-Arduino-Getting-Started)
  - [Nintendo 64](https://github.com/zoggins/RetroSpy/wiki/RetroSpy-Hardware-Selection)
- - PlayStation 2
- - [GameCube](https://github.com/zoggins/RetroSpy/wiki/RetroSpy-Hardware-Selection)
  - [PlayStation 2](https://github.com/zoggins/RetroSpy/wiki/Playstation-1-&-2-on-Arduino-Getting-Started) 
+ - [GameCube](https://github.com/zoggins/RetroSpy/wiki/RetroSpy-Hardware-Selection)
 
 Additionally, RetroSpy has experimental support for:
 
