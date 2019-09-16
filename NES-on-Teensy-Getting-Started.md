@@ -37,6 +37,7 @@ This is the most time consuming piece, especially if you have never done any wir
 4. Next you will need to use a digital multimeter or continuity tester to figure out which pin on your controller plugin goes to which wire in the extension cable, make sure to write down your findings.  Do NOT trust the color of the wires, the colors will vary from cable to cable.
 
 5. For the NES you need to splice the Latch(OUT 0), Data(D1), and Clock(CUP) lines based on this pinout.
+
 ![](https://raw.githubusercontent.com/zoggins/RetroSpy/master/docs/tutorial-images/nes-pinout.png) 
 
 6. Figure out the length you need between your controller extension cable/Arduino and cut and strip a wire for each wire you are going to splice into.
