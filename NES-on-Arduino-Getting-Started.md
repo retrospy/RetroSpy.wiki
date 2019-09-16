@@ -2,7 +2,7 @@
 1. [Arduino Uno](http://www.amazon.com/Arduino-UNO-board-DIP-ATmega328P/dp/B006H06TVG)
 2. [USB cable](http://www.amazon.com/AmazonBasics-Hi-Speed-A-Male-B-Male-Meters/dp/B001TH7GUA/) to connect the Arduino to your computer
 3. [NES controller extension cable](https://www.amazon.com/Wiresmith-Extension-Original-Nintendo-NES-Controller/dp/B07T536CSB)
-4. Wires to solder into the controller extension cable to go to the Arduino (Male to Male Dupont wires, such as [these](amazon.com/GenBasic-Solderless-Dupont-Compatible-Breadboard-Prototyping/dp/B01L5UJ36U) work very well)
+4. Wires to solder into the controller extension cable to go to the Arduino, like [these](https://www.amazon.com/Elegoo-EL-CP-004-Multicolored-Breadboard-arduino/dp/B01EV70C78)
 5. Wire cutters/strippers
 6. Soldering iron and solder
 7. Electrical tape and/or heat shrink tubing
