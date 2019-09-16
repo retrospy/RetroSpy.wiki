@@ -8,7 +8,7 @@ There are two hardware solutions for using RetroSpy with non-USB-based controlle
 ### Cons
 * Will never support Wii, Dreamcast, Amiga CD32 and possibly more controller types down the road.
 
-## Option 2: Teensy
+## Option 2: Teensy 3.5
 ### Supported Systems
  * [NES](https://github.com/zoggins/RetroSpy/wiki/NES-on-Teensy-Getting-Started)
 ### Pros
