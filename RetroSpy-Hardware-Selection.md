@@ -1,0 +1,24 @@
+# Choosing Your Hardware
+There are two hardware solutions for using RetroSpy with non-USB-based controllers.  Each has its own pros and cons.
+## Option 1: Arduino
+### Supported Systems
+ * [NES](https://github.com/zoggins/RetroSpy/wiki/NES-on-Arduino-Getting-Started)
+### Pros 
+* This is the most tried and true RetroSpy hardware platform.
+### Cons
+* Will never support Wii, Dreamcast, Amiga CD32 and possibly more controller types down the road.
+
+## Option 2: Teensy
+### Supported Systems
+ * [NES](https://github.com/zoggins/RetroSpy/wiki/NES-on-Teensy-Getting-Started)
+### Pros
+* Supports Wii, Dreamcast and Amiga CD32.
+* Is capable of supported all controllers that Arduino does in the long term.
+### Cons
+* Not all of the Arduino supported controller types have been ported to Teensy, yet.
+* Slightly more complicated software/hardware setup.
+
+## Make Your Choice
+My personal conclusion is that if you don't need Wii, Dreamcast or Amiga CD32 stick with the Arduino. However the Teensy is also good, so if you want to go that route it is also a solid choice.
+
+* Click the link of the console name in the above supported systems of the one you choose.
