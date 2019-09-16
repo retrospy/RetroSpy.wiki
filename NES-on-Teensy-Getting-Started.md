@@ -3,7 +3,7 @@
 2. [USB cable](https://www.amazon.com/Staging-Product-Not-Retail-Sale/dp/B0741WGQ36/ref=sr_1_1_sspa?s=electronics&ie=UTF8&qid=1548799929&sr=1-1-spons&keywords=micro+USB+cable&psc=1) to connect the Teensy to your computer
 3. [NES controller extension cable](https://www.amazon.com/Wiresmith-Extension-Original-Nintendo-NES-Controller/dp/B07T536CSB)
 4. (Optional) [Breadboard](https://www.amazon.com/EL-CP-003-Breadboard-Solderless-Distribution-Connecting/dp/B01EV6LJ7G/ref=pd_lpo_vtph_21_bs_img_1?_encoding=UTF8&psc=1&refRID=NW19FZVRQYZDFQC900X00)
-5. Wires to solder into the controller extension cable to go to the Arduino (Male to Male Dupont wires, such as [these](https://www.amazon.com/GenBasic-Solderless-Dupont-Compatible-Breadboard-Prototyping/dp/B01L5UJ36U) work very well)
+5. Wires to solder into the controller extension cable to go to the Arduino, like [these](https://www.amazon.com/Elegoo-EL-CP-004-Multicolored-Breadboard-arduino/dp/B01EV70C78)
 6. Wire cutters/strippers
 7. Soldering iron and solder
 8. Electrical tape and/or heat shrink tubing
