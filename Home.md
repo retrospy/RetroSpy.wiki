@@ -16,10 +16,11 @@ A fork of [NintendoSpy](https://github.com/jaburns/NintendoSpy), RetroSpy is des
  - [SNES](https://github.com/zoggins/RetroSpy/wiki/RetroSpy-Hardware-Selection)
  - 3DO
  - Sega Saturn
- - PlayStation
+ - [PlayStation](https://github.com/zoggins/RetroSpy/wiki/Playstation-1-&-2-on-Arduino-Getting-Started)
  - [Nintendo 64](https://github.com/zoggins/RetroSpy/wiki/RetroSpy-Hardware-Selection)
  - PlayStation 2
- - [GameCube](https://github.com/zoggins/RetroSpy/wiki/RetroSpy-Hardware-Selection) 
+ - [GameCube](https://github.com/zoggins/RetroSpy/wiki/RetroSpy-Hardware-Selection)
+ - [PlayStation 2](https://github.com/zoggins/RetroSpy/wiki/Playstation-1-&-2-on-Arduino-Getting-Started) 
 
 Additionally, RetroSpy has experimental support for:
 
