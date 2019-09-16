@@ -33,4 +33,4 @@ A fork of [NintendoSpy](https://github.com/jaburns/NintendoSpy), RetroSpy is des
  
 Additionally, RetroSpy has experimental support for:
 
- - [Atari Paddles](https://github.com/zoggins/RetroSpy/blob/master/docs/experimental/Paddles.md)
+ - [Atari Paddles](https://github.com/zoggins/RetroSpy/wiki/Atari-Paddles-on-Arduino-Getting-Started)
