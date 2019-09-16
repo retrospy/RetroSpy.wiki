@@ -17,9 +17,9 @@ A fork of [NintendoSpy](https://github.com/jaburns/NintendoSpy), RetroSpy is des
  - 3DO
  - Sega Saturn
  - PlayStation
- - Nintendo 64
+ - [Nintendo 64](https://github.com/zoggins/RetroSpy/wiki/RetroSpy-Hardware-Selection)
  - PlayStation 2
- - GameCube 
+ - [GameCube](https://github.com/zoggins/RetroSpy/wiki/RetroSpy-Hardware-Selection) 
 
 Additionally, RetroSpy has experimental support for:
 
