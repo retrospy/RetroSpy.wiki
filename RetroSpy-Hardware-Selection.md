@@ -19,4 +19,4 @@ There are two hardware solutions for using RetroSpy with non-USB-based controlle
 * Slightly more complicated software/hardware setup.
 
 ## Make Your Choice
-My personal conclusion is that if you don't need Wii, Dreamcast or Amiga CD32 stick with the Arduino. However the Teensy is also good, so if you want to go that route it is also a solid choice.  To continue, click the link of your console below the hardware platform you have chosen.
+My personal conclusion is that if you don't need Wii, Dreamcast or Amiga CD32 stick with the Arduino. However the Teensy is also good, so if you want to go that route it is also a solid choice.  Click your console's link under the hardware platform you have chosen.
