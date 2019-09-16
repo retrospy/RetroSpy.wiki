@@ -4,6 +4,8 @@ There are two hardware solutions for using RetroSpy with non-USB-based controlle
 ### Supported Systems
  * [NES](https://github.com/zoggins/RetroSpy/wiki/NES-on-Arduino-Getting-Started)
  * [SNES](https://github.com/zoggins/RetroSpy/wiki/SNES-on-Arduino-Getting-Started)
+ * [Nintendo 64](https://github.com/zoggins/RetroSpy/wiki/N64-on-Arduino-Getting-Started)
+ * [GameCube](https://github.com/zoggins/RetroSpy/wiki/GameCube-on-Arduino-Getting-Started)
 ### Pros 
 * This is the most tried and true RetroSpy hardware platform.
 ### Cons
@@ -13,6 +15,8 @@ There are two hardware solutions for using RetroSpy with non-USB-based controlle
 ### Supported Systems
  * [NES](https://github.com/zoggins/RetroSpy/wiki/NES-on-Teensy-Getting-Started)
  * [SNES](https://github.com/zoggins/RetroSpy/wiki/SNES-on-Teensy-Getting-Started)
+ * [Nintendo 64](https://github.com/zoggins/RetroSpy/wiki/N64-on-Teensy-Getting-Started)
+ * [GameCube](https://github.com/zoggins/RetroSpy/wiki/GameCube-on-Teensy-Getting-Started)
 ### Pros
 * Supports Wii, Dreamcast and Amiga CD32.
 * Is capable of supported all controllers that Arduino does in the long term.
