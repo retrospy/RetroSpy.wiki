@@ -1,8 +1,11 @@
 # What You Need
+
+It is possible to operate both wired and wireless spying at the same time, but its not required.  You can do either wired or wireless if you choose.
+
 ## Components needed for both wireless and wired controllers
 
 1. [Arduino Uno](http://www.amazon.com/Arduino-UNO-board-DIP-ATmega328P/dp/B006H06TVG)  You might be able to find this cheaper elsewhere.  A clone such as [Funduino](https://www.foxytronics.com/products/265-funduino-uno-r3) works just as well.
-2. [USB cable](http://www.amazon.com/AmazonBasics-Hi-Speed-A-Male-B-Male-Meters/dp/B001TH7GUA/) to connect the Arduino to your computer]
+2. [USB cable](http://www.amazon.com/AmazonBasics-Hi-Speed-A-Male-B-Male-Meters/dp/B001TH7GUA/) to connect the Arduino to your computer
 
 ## Components and Equipment needed wireless controllers
 
@@ -24,7 +27,7 @@
 
 \#2 and #4 are included in the release package of RetroSpy.  The firmware is located in the ``experimental/cdi`` folder and is called ``cdi.ino``.   Just run ``RetroSpy.exe`` to launch the display software.
 
-## Instructions
+# Instructions
 
 ## Wiring
 
