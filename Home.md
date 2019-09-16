@@ -13,7 +13,7 @@ A fork of [NintendoSpy](https://github.com/jaburns/NintendoSpy), RetroSpy is des
  - Sega Genesis
  - TurboGraphx-16
  - Neo-Geo 
- - SNES
+ - [SNES](https://github.com/zoggins/RetroSpy/wiki/RetroSpy-Hardware-Selection)
  - 3DO
  - Sega Saturn
  - PlayStation
