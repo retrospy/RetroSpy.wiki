@@ -34,7 +34,7 @@ This is the most time consuming piece, especially if you have never done any wir
 
 4. Next you will need to use a digital multimeter or continuity tester to figure out which pin on your controller plugin goes to which wire in the extension cable, make sure to write down your findings.  Do NOT trust the color of the wires, the colors will vary from cable to cable.
 
-5. For the N64 you need to splice the Data and GND lines based on this pinout.  NOTE: This diagram is looking at the end of the controller cable.
+5. For the N64 you need to splice the Data and GND lines based on this pinout.  NOTE: This diagram is looking at the male end of the controller cable.
 
 ![](https://raw.githubusercontent.com/zoggins/RetroSpy/master/docs/tutorial-images/n64-pinout.gif) 
 
