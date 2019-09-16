@@ -17,6 +17,7 @@ There are two hardware solutions for using RetroSpy with non-USB-based controlle
  * [SNES](https://github.com/zoggins/RetroSpy/wiki/SNES-on-Teensy-Getting-Started)
  * [Nintendo 64](https://github.com/zoggins/RetroSpy/wiki/N64-on-Teensy-Getting-Started)
  * [GameCube](https://github.com/zoggins/RetroSpy/wiki/GameCube-on-Teensy-Getting-Started)
+ * [Amiga CD32](https://github.com/zoggins/RetroSpy/wiki/Amiga-CD32-on-Teensy-Getting-Started)
  * [Dreamcast](https://github.com/zoggins/RetroSpy/wiki/Dreamcast-on-Teensy-Getting-Started)
  * [Wii](https://github.com/zoggins/RetroSpy/wiki/Wii-on-Teensy-Getting-Started)
 ### Pros
