@@ -34,3 +34,15 @@ A fork of [NintendoSpy](https://github.com/jaburns/NintendoSpy), RetroSpy is des
 Additionally, RetroSpy has experimental support for:
 
  - Atari 2600 [Paddles](https://github.com/zoggins/RetroSpy/wiki/Atari-Paddles-on-Arduino-Getting-Started)
+
+Wishlist:
+
+ - Coleco ColecoVision
+ - Commodore 64 mice and paddles
+ - Commodore CDTV wireless remote
+ - Atari Jaguar
+ - PS/2 Keyboards
+ - Sega Saturn Keyboard
+ - Dreamcast Keyboard
+ - Sega Genesis Mini
+ - TurboGrafx-16 Mini
