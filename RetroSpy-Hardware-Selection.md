@@ -34,6 +34,9 @@ There are two hardware solutions for using RetroSpy with non-USB-based controlle
  * [Amiga CD32](https://github.com/zoggins/RetroSpy/wiki/Amiga-CD32-on-Teensy-Getting-Started)
  * [Dreamcast](https://github.com/zoggins/RetroSpy/wiki/Dreamcast-on-Teensy-Getting-Started)
  * [Wii](https://github.com/zoggins/RetroSpy/wiki/Wii-on-Teensy-Getting-Started)
+ * [Nintendo NES Classic](https://github.com/zoggins/RetroSpy/wiki/Wii-on-Teensy-Getting-Started)
+ * [Nintendo SNES Classic](https://github.com/zoggins/RetroSpy/wiki/Wii-on-Teensy-Getting-Started)
+
 ### Pros
 * Supports Wii, Dreamcast and Amiga CD32.
 * Is capable of supported all controllers that Arduino does in the long term.
