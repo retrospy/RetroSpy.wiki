@@ -2,10 +2,24 @@
 There are two hardware solutions for using RetroSpy with non-USB-based controllers.  Each has its own pros and cons.
 ## Option 1: Arduino
 ### Supported Systems
- * [NES](https://github.com/zoggins/RetroSpy/wiki/NES-on-Arduino-Getting-Started)
- * [SNES](https://github.com/zoggins/RetroSpy/wiki/SNES-on-Arduino-Getting-Started)
- * [Nintendo 64](https://github.com/zoggins/RetroSpy/wiki/N64-on-Arduino-Getting-Started)
- * [GameCube](https://github.com/zoggins/RetroSpy/wiki/GameCube-on-Arduino-Getting-Started)
+ - Atari 2600 [joysticks](https://github.com/zoggins/RetroSpy/wiki/Classic-DB9-Controllers-on-Arduino-Getting-Started), [Driving controllers](https://github.com/zoggins/RetroSpy/wiki/Atari-Driving-Controller-on-Arduino-Getting-Started), [Keyboard Controllers](https://github.com/zoggins/RetroSpy/wiki/Atari-Keyboard-Controller-on-Arduino-Getting-Started) and the [Omega Race Booster Grip](https://github.com/zoggins/RetroSpy/wiki/Atari-Omega-Race-Booster-Grip-on-Arduino-Getting-Started)
+ - [Mattell Intellivision](https://github.com/zoggins/RetroSpy/wiki/Intellivision-on-Arduino-Getting-Started)
+ - Commodore 64/128/+4/Vic-20 [joysticks](https://github.com/zoggins/RetroSpy/wiki/Classic-DB9-Controllers-on-Arduino-Getting-Started)
+ - [NES](https://github.com/zoggins/RetroSpy/wiki/NES-on-Arduino-Getting-Started)
+ - Commodore Amiga (non-CD32) [controllers](https://github.com/zoggins/RetroSpy/wiki/Classic-DB9-Controllers-on-Arduino-Getting-Started) and [mice](https://github.com/zoggins/RetroSpy/wiki/Amiga-Mice-on-Arduino-Getting-Started)
+ - [Sega Master System](https://github.com/zoggins/RetroSpy/wiki/Classic-DB9-Controllers-on-Arduino-Getting-Started)
+ - [NEC TurboGraphx-16](https://github.com/zoggins/RetroSpy/wiki/TurboGrafx-16-PC-Engine-on-Arduino-Getting-Started)
+ - [Sega Genesis](https://github.com/zoggins/RetroSpy/wiki/Genesis-on-Arduino-Getting-Started)
+ - [SNK Neo Geo](https://github.com/zoggins/RetroSpy/wiki/Neo-Geo-on-Arduino-Getting-Started)
+ - [SNES](https://github.com/zoggins/RetroSpy/wiki/SNES-on-Arduino-Getting-Started)
+ - [Philips CD-i](https://github.com/zoggins/RetroSpy/wiki/CDi-on-Arduino-Getting-Started)
+ - [3DO](https://github.com/zoggins/RetroSpy/wiki/3DO-on-Arduino-Getting-Started)
+ - [Sega Saturn](https://github.com/zoggins/RetroSpy/wiki/Saturn-on-Arduino-Getting-Started)
+ - [Sony PlayStation](https://github.com/zoggins/RetroSpy/wiki/Playstation-1-&-2-on-Arduino-Getting-Started)
+ - [Nintendo 64](https://github.com/zoggins/RetroSpy/wiki/N64-on-Arduino-Getting-Started)
+ - [Sony PlayStation 2](https://github.com/zoggins/RetroSpy/wiki/Playstation-1-&-2-on-Arduino-Getting-Started)
+ - [GameCube](https://github.com/zoggins/RetroSpy/wiki/GameCube-on-Arduino-Getting-Started)
+
 ### Pros 
 * This is the most tried and true RetroSpy hardware platform.
 ### Cons
