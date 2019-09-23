@@ -1,5 +1,5 @@
 # Supported Consoles
-* Commodore 64 Mini
+* The C64 Mini
 * Microsoft Xbox
 * Microsoft Xbox 360
 * Nintendo Switch
