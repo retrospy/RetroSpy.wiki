@@ -1,10 +1,11 @@
 # Supported Consoles
-* The C64 Mini
+
 * Microsoft Xbox
 * Microsoft Xbox 360
 * Nintendo Switch
-* Sega Genesis Mini
 * Sony PlayStation Classic
+* The C64 Mini
+* Sega Genesis Mini
 
 # Known Issues
 * Memory cards and the Xbox Communicator are not currently supported for original Xbox on the controller being spied on.
