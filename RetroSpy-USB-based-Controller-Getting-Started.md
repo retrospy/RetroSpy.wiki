@@ -5,6 +5,7 @@
 * Nintendo Switch
 * Sony PlayStation Classic
 * The C64 Mini
+* Neo Geo Mini
 * Sega Genesis Mini
 
 # Known Issues
