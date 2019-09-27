@@ -7,6 +7,8 @@
 * (May Be Necessary) [Ethernet cable](https://amzn.to/2Zpo3fq)
 * (For original Xbox only) [USB Adapter Cable for Xbox](https://amzn.to/2LViIJr)
 * (For original Xbox only) [Xbox Controller to PC USB Adapter Cable](https://amzn.to/2YFsJAo)
+* (For Neo Geo Mini only) [USB C Adapter Hi-Speed USB USB-A 3.0 to USB Type C](https://www.amazon.com/gp/product/B07SH1KPY6)
+* (For Neo Geo Mini only) [USB Type-C to USB 3.1 Gen1 Female Adapter Cable](https://www.amazon.com/gp/product/B01GGKYYT0)
 * (Optional) [BeagleBone Black Transparent Case](https://amzn.to/2LS7sh2)
 
 # Step 1: Install the latest RetroSpy OS image
