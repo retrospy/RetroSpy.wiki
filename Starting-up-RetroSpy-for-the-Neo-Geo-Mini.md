@@ -11,4 +11,4 @@ Open RetroSpy.exe.
 4. Wait a second for everything to connect.
 5. Success!
 
-![](https://github.com/zoggins/RetroSpy/blob/master/docs/tutorial-images/neogeomini-retrospy.png)
+![](https://github.com/zoggins/RetroSpy/blob/master/docs/tutorial-images/neogeomini-retrospy.PNG)
