@@ -1,3 +1,6 @@
+# Known Issues
+- Up/Down/Left/Right do not display correctly when in the CollectorVision Phoenix menu.
+- Up/Down/Left/Right display lags in the AtariMax Ultimate SD Multicart for ColecoVision menu.
 # What You Need
 1. [Arduino Uno](http://www.amazon.com/Arduino-UNO-board-DIP-ATmega328P/dp/B006H06TVG)
 2. [USB cable](http://www.amazon.com/AmazonBasics-Hi-Speed-A-Male-B-Male-Meters/dp/B001TH7GUA/) to connect the Arduino to your computer
