@@ -62,13 +62,13 @@ This is the most time consuming piece, especially if you have never done any wir
 
 |   NES   | Teensy Digital Pin |
 |:-------:|:-------------------:|
-|   GND   |    Not Connected    |
+|   GND   |    GND    |
 |  Clock  |         21          |
 |  Latch  |          8          |
 |   Data  |          6          |
 |   5V    |    Not Connected    |
-|  Zp.LS  |    Not Connected    |
-|  Zp.TP  |    Not Connected    |
+|  Zp.LS  |    7    |
+|  Zp.TP  |    20    |
 
 2. Plug the controller into the controller extension cable.
 
