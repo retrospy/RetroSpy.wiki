@@ -41,7 +41,6 @@ Additionally, RetroSpy has experimental support for:
 
 Wishlist:
 
- - Coleco ColecoVision
  - Commodore 64 mice and paddles
  - Commodore CDTV wireless remote
  - Atari Jaguar
