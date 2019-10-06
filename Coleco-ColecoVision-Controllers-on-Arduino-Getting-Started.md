@@ -1,6 +1,11 @@
 # Known Issues
 - Up/Down/Left/Right do not display correctly when in the CollectorVision Phoenix menu.
-- Up/Down/Left/Right display lags in the AtariMax Ultimate SD Multicart for ColecoVision menu.
+- Common ground between the Arduino and the ColecoVision is required, but this poses some difficulty because the controller port does not have a common ground pin.  Below are some options to handle this.
+    * You might get lucky and the power of AC will just magically make it work.  This is less likely to be the case if you are using a laptop as your display machine.
+    * If you are using a CollectorVision Phoenix you can connect Arduino GND to the GND pin of either the PS/2 keyboard port or the SNES controller port.
+    * If you don't need the second controller port you can connect its GND pin to Arudino GND.
+    * If you don't need the spinner you can connect move pin 9 from Arduino digital pin 8 to Arduino GND, however you will lose the ability to display the spinner.
+
 # What You Need
 1. [Arduino Uno](http://www.amazon.com/Arduino-UNO-board-DIP-ATmega328P/dp/B006H06TVG)
 2. [USB cable](http://www.amazon.com/AmazonBasics-Hi-Speed-A-Male-B-Male-Meters/dp/B001TH7GUA/) to connect the Arduino to your computer
@@ -13,15 +18,16 @@
 
 1. [The latest Arduino software](http://arduino.cc/en/Main/Software)
 2. Firmware for the Arduino
-3. PC software to connect to the Arduino and display the controller
+3. Nico's PinChangeInterrupt Ardunio library, found [here](https://github.com/NicoHood/PinChangeInterrupt)
+4. PC software to connect to the Arduino and display the controller
 
-#2 and #3 above are included in the release package of RetroSpy. The firmware is located in the `firmware` folder and is called `firmware.ino`. Just run RetroSpy.exe to launch the display software.
+#2 and #4 are included in the release package of RetroSpy.  The firmware is located in the ``experimental/ColecoVision`` folder and is called ``ColecoVision.ino``.   Just run ``RetroSpy.exe`` to launch the display software.
 
 # Instructions
 
 ## Wiring
 
-It is possible to solder jumper wires onto each wire of the extension cable like some other platforms, but since ColecoVision controllers use a standard DB9 port, we can build a cable with no soldering required.
+It is possible to solder jumper wires onto each wire of the extension cable like some other platforms, but since ColecoVision joysticks use a standard DB9 port, we can build a cable with no soldering required.
 
 ## Hooking it up
 
@@ -39,8 +45,8 @@ It is possible to solder jumper wires onto each wire of the extension cable like
 |    4    |          5          |
 |    5    |          9          |
 |    6    |          6          |
-|    7    |          7          | 
-|    8    |         10          |  
+|    7    |          7    |
+|    8    |         10    |
 |    9    |          8          |
 
 3. Plug the USB cable into the Arduino.
@@ -61,13 +67,11 @@ Once the wiring is done and everything is hooked up to your game system and comp
 
 ![](https://raw.githubusercontent.com/zoggins/RetroSpy/master/docs/tutorial-images/readme_images/emptyide.png)
 
-4. Download and unzip the [latest release of RetroSpy](https://github.com/zoggins/RetroSpy/releases/latest) somewhere.
+4. Install Nico's PinChangeInterrupt library.  Installation directions are [here](https://github.com/NicoHood/PinChangeInterrupt#installation).
 
-5. Select File->Open and open the ``firmware.ino`` file from the firmware folder of the unzipped RetroSpy release.
+5. Download and unzip the [latest release of RetroSpy](https://github.com/zoggins/RetroSpy/releases/latest) somewhere.
 
-6. Now uncomment the option for `MODE_COLECOVISION`. Note that `MODE_SNES` is uncommented in this image. 
-
-![](https://raw.githubusercontent.com/zoggins/RetroSpy/master/docs/tutorial-images/readme_images/uncomment.png)
+6. Select File->Open and open the ``ColecoVision.ino`` file from the ``experimental/ColecoVision`` folder of the unzipped RetroSpy release.
 
 7. Hit the upload button (right pointing arrow) located just under the 'Edit' menu, this will upload and run the software on the Arduino. It should look like the following image. Once successfully uploaded, you won't have to upload software again to the Arduino again unless you want to change controller modes. 
 
