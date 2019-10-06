@@ -59,7 +59,7 @@ This is the most time consuming piece, especially if you have never done any wir
 
 |   SNES   | Arduino Digital Pin |
 |:-------:|:-------------------:|
-|   GND   |    Not Connected    |
+|   GND   |    GND    |
 |  Clock  |          6          |
 |  Latch  |          3          |
 |   Data  |          4          |
