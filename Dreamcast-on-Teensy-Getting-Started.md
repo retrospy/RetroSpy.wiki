@@ -64,7 +64,7 @@ This is the most time consuming piece, especially if you have never done any wir
 |:-------------:|:-------------------:|
 |   Data pin 1  |          2          |
 |      5V       |    Not Connected    |
-|      GND      |    Not Connected    |
+|      GND      |    GND    |
 |     Sense     |    Not Connected    |
 |   Data pin 5  |          14         |
 
