@@ -68,7 +68,7 @@ This is the most time consuming piece, especially if you have never done any wir
 |    6      |          8          |
 |    7      |          5          |
 |    8      |          4          |
-|    9      |    Not Connected    |
+|    9      |    GND    |
 
 2. Plug the controller into the controller extension cable.
 
