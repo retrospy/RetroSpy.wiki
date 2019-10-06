@@ -61,7 +61,7 @@ This is the most time consuming piece, especially if you have never done any wir
 
 |   SNES   | Teensy Digital Pin |
 |:-------:|:-------------------:|
-|   GND   |    Not Connected    |
+|   GND   |    GND    |
 |  Clock  |         21          |
 |  Latch  |          8          |
 |   Data  |          6          |
