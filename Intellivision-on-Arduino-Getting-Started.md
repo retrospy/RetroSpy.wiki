@@ -34,7 +34,7 @@ It is possible to solder jumper wires onto each wire of the extension cable like
 |    2    |          3          |
 |    3    |          4          |
 |    4    |          5          |
-|    5    |    Not Connected    |
+|    5    |    GND    |
 |    6    |          7          |
 |    7    |         10          |
 |    8    |         11          |
