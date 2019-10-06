@@ -38,7 +38,7 @@ It is possible to solder jumper wires onto each wire of the extension cable like
 |    5    |          6          |
 |    6    |          7          |
 |    7    |    Not Connected    |
-|    8    |    Not Connected    |
+|    8    |    GND    |
 |    9    |          8          |
 
 **NOTE**:  This is the same pinout as a standard Atari Joystick RetroSpy cable.
