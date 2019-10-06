@@ -30,7 +30,7 @@ It is possible to solder jumper wires onto each wire of the extension cable like
 
 | DB15 Pin | Arduino Digital Pin |
 |:--------:|:-------------------:|
-|    1     |    Not Connected    |
+|    1     |    GND    |
 |    2     |    Not Connected    |
 |    3     |          2          |
 |    4     |          3          |
