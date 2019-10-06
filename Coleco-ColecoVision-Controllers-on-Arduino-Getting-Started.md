@@ -1,7 +1,7 @@
 # Known Issues
 - Up/Down/Left/Right do not display correctly when in the CollectorVision Phoenix menu.
 - Common ground between the Arduino and the ColecoVision is required, but this poses some difficulty because the controller port does not have a common ground pin.  Below are some options to handle this.
-    * You might get lucky and the power of AC will just magically make it work.  This is less likely to be the case if you are using a laptop as your display machine.
+    * You might get lucky and the power of AC will just magically make it work.  This is less likely to be the case if you are using a laptop as your display machine.  Running the Arduino through a powered USB hub might fix the problem on a laptop.
     * If you are using a CollectorVision Phoenix you can connect Arduino GND to the GND pin of either the PS/2 keyboard port or the SNES controller port.
     * If you don't need the second controller port you can connect its GND pin to Arudino GND.
     * If you don't need the spinner you can connect move pin 9 from Arduino digital pin 8 to Arduino GND, however you will lose the ability to display the spinner.
