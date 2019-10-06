@@ -40,7 +40,7 @@ For all games, except Star Raiders and Big Bird's Egg Catch, the following conne
 |    5    |          6          |
 |    6    |          7          |
 |    7    |    Not Connected    |
-|    8    |    Not Connected    |
+|    8    |    GND    |
 |    9    |          8          |
 
 **NOTE**:  This is the same pinout as a standard Atari Joystick RetroSpy cable.
@@ -56,7 +56,7 @@ For Star Raiders and Big Bird's Egg Catch the following connections need to be m
 |    5    |       Analog 0      |
 |    6    |          Digital 7          |
 |    7    |    Not Connected    |
-|    8    |    Not Connected    |
+|    8    |    GND    |
 |    9    |       Analog 1      |
 
 **NOTE**:  This is very similar to the pinout of the RetroSpy cable for the Atari Paddles.
