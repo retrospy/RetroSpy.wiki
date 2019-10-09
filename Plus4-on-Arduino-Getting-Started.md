@@ -1,0 +1,1 @@
+Currently there is no support for native Plus/4 joysticks.  The easiest option, at the moment, is to buy an adapter like [this](https://amigakit.amiga.store/product_info.php?products_id=936) and spy on the controller via these instructions [here](https://github.com/zoggins/RetroSpy/wiki/Classic-DB9-Controllers-on-Arduino-Getting-Started).
