@@ -11,7 +11,7 @@
 * (For Neo Geo Mini only) [USB Type-C to USB 3.1 Gen1 Female Adapter Cable](https://www.amazon.com/gp/product/B01GGKYYT0)
 * (Optional) [BeagleBone Black Transparent Case](https://amzn.to/2LS7sh2)
 
-_NOTE_:  A [SeeedStudio BeagleBone Green](https://www.amazon.com/SeeedStudio-BeagleBone-Ethernet-USB-Graphics-Accelerator/dp/B01AIC5AP4) has been confirmed to work and is cheaper than the black, but I haven't gotten a chance to test it myself.
+*NOTE*:  A [SeeedStudio BeagleBone Green](https://www.amazon.com/SeeedStudio-BeagleBone-Ethernet-USB-Graphics-Accelerator/dp/B01AIC5AP4) has been confirmed to work and is cheaper than the Black, but I haven't gotten a chance to test it myself.
 
 # Step 1: Install the latest RetroSpy OS image
 
