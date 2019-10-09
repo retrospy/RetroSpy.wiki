@@ -17,6 +17,7 @@ There are two hardware solutions for using RetroSpy with non-USB-based controlle
  - [SNES](https://github.com/zoggins/RetroSpy/wiki/SNES-on-Arduino-Getting-Started)
  - [Philips CD-i](https://github.com/zoggins/RetroSpy/wiki/CDi-on-Arduino-Getting-Started)
  - [3DO](https://github.com/zoggins/RetroSpy/wiki/3DO-on-Arduino-Getting-Started)
+ - _COMING SOON_ Atari Jaguar [Standard and Pro controllers](https://github.com/zoggins/RetroSpy/wiki/Jaguar-on-Arduino-
  - [Sega Saturn](https://github.com/zoggins/RetroSpy/wiki/Saturn-on-Arduino-Getting-Started)
  - [Sony PlayStation](https://github.com/zoggins/RetroSpy/wiki/Playstation-1-&-2-on-Arduino-Getting-Started)
  - [Nintendo 64](https://github.com/zoggins/RetroSpy/wiki/N64-on-Arduino-Getting-Started)
