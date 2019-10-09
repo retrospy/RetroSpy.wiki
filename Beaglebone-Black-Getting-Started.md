@@ -1,5 +1,5 @@
 # Step 0:  What You Need
-* [BeagleBone Black Rev C (4G) Single Board Computer Development Board](https://amzn.to/2STs3SX) or [SeeedStudio BeagleBone Green](https://www.amazon.com/SeeedStudio-BeagleBone-Ethernet-USB-Graphics-Accelerator/dp/B01AIC5AP4)
+* [BeagleBone Black Rev C (4G) Single Board Computer Development Board](https://amzn.to/2STs3SX)
 * [USB Y Cable for External Hard Drive - USB A to mini B](https://amzn.to/2SY3hB5)
 * [MicroSD Card >= 4GB](https://amzn.to/2YHvotK)
 * MicroSD Card Reader of some kind, like [this](https://amzn.to/31aNj9I)
@@ -10,6 +10,8 @@
 * (For Neo Geo Mini only) [USB C Adapter Hi-Speed USB USB-A 3.0 to USB Type C](https://www.amazon.com/gp/product/B07SH1KPY6)
 * (For Neo Geo Mini only) [USB Type-C to USB 3.1 Gen1 Female Adapter Cable](https://www.amazon.com/gp/product/B01GGKYYT0)
 * (Optional) [BeagleBone Black Transparent Case](https://amzn.to/2LS7sh2)
+
+_NOTE_:  A [SeeedStudio BeagleBone Green](https://www.amazon.com/SeeedStudio-BeagleBone-Ethernet-USB-Graphics-Accelerator/dp/B01AIC5AP4) has been confirmed to work and is cheaper than the black, but I haven't gotten a chance to test it myself.
 
 # Step 1: Install the latest RetroSpy OS image
 
