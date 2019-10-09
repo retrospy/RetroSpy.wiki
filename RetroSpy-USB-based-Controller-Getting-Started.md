@@ -16,7 +16,7 @@
 
 # Choosing Your Hardware
 There are two hardware solutions for using RetroSpy with USB-based controllers/consoles.  Each has its own pros and cons.
-## Option 1: Beaglebone Black
+## Option 1: Beaglebone Black/Green
 ### Pros 
 * Requires no additional configuration once the firmware is loaded.
 ### Cons
