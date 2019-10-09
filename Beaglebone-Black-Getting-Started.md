@@ -1,5 +1,5 @@
 # Step 0:  What You Need
-* [BeagleBone Black Rev C (4G) Single Board Computer Development Board](https://amzn.to/2STs3SX)
+* [BeagleBone Black Rev C (4G) Single Board Computer Development Board](https://amzn.to/2STs3SX) or [SeeedStudio BeagleBone Green](https://www.amazon.com/SeeedStudio-BeagleBone-Ethernet-USB-Graphics-Accelerator/dp/B01AIC5AP4)
 * [USB Y Cable for External Hard Drive - USB A to mini B](https://amzn.to/2SY3hB5)
 * [MicroSD Card >= 4GB](https://amzn.to/2YHvotK)
 * MicroSD Card Reader of some kind, like [this](https://amzn.to/31aNj9I)
