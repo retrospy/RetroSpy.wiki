@@ -66,8 +66,6 @@ Once the wiring is done and everything is hooked up to your game system and comp
 
 5. Select File->Open and open the ``Paddles.ino`` file from the ``experimental/Paddles`` folder of the unzipped RetroSpy release.
 
-![](https://raw.githubusercontent.com/zoggins/RetroSpy/master/docs/tutorial-images/readme_images/uncomment.png)
-
 6. Now will likely need to modify the highlighted values below.  There is no scientific way to pick the best values, it comes down to trial an error.
 
 * **nominal_left_min/nominal_right_min** is the minimum value the left/right paddle is capable of hitting.  If the display is never hitting all the way left the value needs to be increased.  If its hitting left too soon it needs to be decreased.  The minimum value that can be selected is 0 and the maximum value should be less than **nominal_left_max/nominal_right_max**. 
