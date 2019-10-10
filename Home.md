@@ -43,7 +43,6 @@ A fork of [NintendoSpy](https://github.com/jaburns/NintendoSpy), RetroSpy is des
 To-Do List (in rough priority order):
  - TurboGrafx-16 Mini (when its released)
  - PC Engine 3 and 6 button controller support
- - Commodore Paddles
  - Commodore Mice
  - NES Power Pad
  - Commodore CDTV
