@@ -1,6 +1,6 @@
-# Why Experimental?
+# Known Issues
 
-Atari paddle support is experimental because the current output sucks.  The technical details of how Atari handles the paddles is beyond the scope of this document, but implementation causes the output to jitter pretty badly. I have tried to do some amount of smoothing, but the jitter still exists.  Additionally, the parameters for the smoothing code are very likely specific paddle dependent.
+* The display is somewhat jittery around the edges of the paddle.  This is due to the way the paddles work and I have done my best to minimize it, but its not perfect.
 
 # What You Need
 1. [Arduino Uno](http://www.amazon.com/Arduino-UNO-board-DIP-ATmega328P/dp/B006H06TVG)
@@ -64,7 +64,7 @@ Once the wiring is done and everything is hooked up to your game system and comp
 
 4. Download and unzip the [latest release of RetroSpy](https://github.com/zoggins/RetroSpy/releases/latest) somewhere.
 
-5. Select File->Open and open the ``Paddles.ino`` file from the ``experimental/Paddles folder`` of the unzipped RetroSpy release.
+5. Select File->Open and open the ``Paddles.ino`` file from the ``experimental/Paddles`` folder of the unzipped RetroSpy release.
 
 ![](https://raw.githubusercontent.com/zoggins/RetroSpy/master/docs/tutorial-images/readme_images/uncomment.png)
 
