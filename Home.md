@@ -42,7 +42,6 @@ A fork of [NintendoSpy](https://github.com/jaburns/NintendoSpy), RetroSpy is des
 
 To-Do List (in rough priority order):
  - TurboGrafx-16 Mini (when its released)
- - Commodore Mice
  - NES Power Pad
  - Commodore CDTV
  - Amiga Analog Joysticks
@@ -67,3 +66,4 @@ Wishlist:
  - Native Plus/4 joysticks
  - Master System Sports Pad
  - CD-i Trackball
+ - Commodore Mice
