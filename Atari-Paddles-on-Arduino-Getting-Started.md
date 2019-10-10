@@ -32,17 +32,17 @@ It is possible to solder jumper wires onto each wire of the extension cable like
 
 2. Hook up the breakout board to to your Arduino according to this pinout.
 
-| DB9 Pin | Arduino Pin |
-|:-------:|:-------------------:|
-|    1    |    Not Connected    |
-|    2    |    Not Connected    |
-|    3    |          Digital 4          |
-|    4    |          Digital 5          |
-|    5    |       Analog 0      |
-|    6    |    Not Connected    |
-|    7    |    Not Connected    |
-|    8    |         GND         |
-|    9    |       Analog 1      |
+    | DB9 Pin | Arduino Pin |
+    |:-------:|:-------------------:|
+    |    1    |    Not Connected    |
+    |    2    |    Not Connected    |
+    |    3    |          Digital 4          |
+    |    4    |          Digital 5          |
+    |    5    |       Analog 0      |
+    |    6    |    Not Connected    |
+    |    7    |    Not Connected    |
+    |    8    |         GND         |
+    |    9    |       Analog 1      |
 
 3. Plug the USB cable into the Arduino.
 
