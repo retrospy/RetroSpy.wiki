@@ -1,6 +1,6 @@
 # Known Issues
 
-* The display is somewhat jittery around the edges of the paddle.  This is due to the way the paddles work and I have done my best to minimize it, but its not perfect.
+* The display is jittery due to the arcane way the paddles work.  I have done a lot of work to minimize it, but the jitter is very specific to the paddles combined with the machine so its impossible to solve it for all cases.
 
 # What You Need
 1. [Arduino Uno](http://www.amazon.com/Arduino-UNO-board-DIP-ATmega328P/dp/B006H06TVG)
@@ -68,10 +68,18 @@ Once the wiring is done and everything is hooked up to your game system and comp
 
 ![](https://raw.githubusercontent.com/zoggins/RetroSpy/master/docs/tutorial-images/readme_images/uncomment.png)
 
-6. Hit the upload button (right pointing arrow) located just under the 'Edit' menu, this will upload and run the software on the Arduino. It should look like the following image. Once successfully uploaded, you won't have to upload software again to the Arduino again unless you want to change controller modes. 
+6. Now will likely need to modify the highlighted values below.  There is no scientific way to pick the best values, it comes down to trial an error.
+
+* **nominal_left_min/nominal_right_min** is the minimum value the left/right paddle is capable of hitting.  If the display is never hitting all the way left the value needs to be increased.  If its hitting left too soon it needs to be decreased.  The minimum value that can be selected is 0 and the maximum value should be less than **nominal_left_max/nominal_right_max**. 
+
+* **nominal_left_max/nominal_right_max** is the maximum value the left/right paddle is capable of hitting.  If the display is never hitting all the way right the value needs to be decreased.  If its hitting right too soon it needs to be increased.  The maximum value that can be selected is 1023 and the minimum value should be more than **nominal_left_min/nominal_right_min**. 
+
+![](https://raw.githubusercontent.com/zoggins/RetroSpy/master/docs/tutorial-images/paddle_config.png)
+
+7. Hit the upload button (right pointing arrow) located just under the 'Edit' menu, this will upload and run the software on the Arduino. It should look like the following image. Once successfully uploaded, you won't have to upload software again to the Arduino again unless you want to change controller modes. 
 
 ![](https://raw.githubusercontent.com/zoggins/RetroSpy/master/docs/tutorial-images/readme_images/upload.png)
 
-7. Run ``RetroSpy.exe``.
+8. Run ``RetroSpy.exe``.
 
-8. The selection here should be pretty straightforward, select the 'COMX' port that the Arduino is on, select the controller you are using, select a skin, and hit 'Go'. If everything is hooked up correctly you should see your controller and inputs displaying.
+9. The selection here should be pretty straightforward, select the 'COMX' port that the Arduino is on, select the controller you are using, select a skin, and hit 'Go'. If everything is hooked up correctly you should see your controller and inputs displaying.
