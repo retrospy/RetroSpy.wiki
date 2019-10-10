@@ -47,7 +47,7 @@ To-Do List (in rough priority order):
  - Amiga Analog Joysticks
  - PC-FX
  - Atari 5200 joysticks
- - PS/2 Keyboards
+ - PS/2 Keyboards and mice
  - Dreamcast Keyboard
  - Saturn Keyboard
  - Further improve Atari Paddle Support
