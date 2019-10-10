@@ -74,7 +74,7 @@ Once the wiring is done and everything is hooked up to your game system and comp
 
     * **nominal_left_max/nominal_right_max** is the maximum value the left/right paddle is capable of hitting.  If the display is never hitting all the way right the value needs to be decreased.  If its hitting right too soon it needs to be increased.  The maximum value that can be selected is 1023 and the minimum value should be more than **nominal_left_min/nominal_right_min**. 
 
-![](https://raw.githubusercontent.com/zoggins/RetroSpy/master/docs/tutorial-images/paddle_config.png)
+    ![](https://raw.githubusercontent.com/zoggins/RetroSpy/master/docs/tutorial-images/paddle_config.png)
 
 7. Hit the upload button (right pointing arrow) located just under the 'Edit' menu, this will upload and run the software on the Arduino. It should look like the following image. Once successfully uploaded, you won't have to upload software again to the Arduino again unless you want to change controller modes. 
 
