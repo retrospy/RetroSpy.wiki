@@ -47,6 +47,7 @@ To-Do List (in rough priority order):
  - Commodore Mice
  - NES Power Pad
  - Commodore CDTV
+ - Amiga Analog Joysticks
  - PC-FX
  - Atari 5200 joysticks
  - PS/2 Keyboards
