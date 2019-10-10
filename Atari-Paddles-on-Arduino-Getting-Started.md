@@ -1,6 +1,7 @@
 # Known Issues
 
 * The display is jittery due to the arcane way the paddles work.  I have done a lot of work to minimize it, but the jitter is very specific to the paddles combined with the machine so its impossible to solve it for all cases.
+* On the VIC-20 one of the paddle button's display flickers.  There is some form of noise on Pin 4 of the controller port.
 
 # What You Need
 1. [Arduino Uno](http://www.amazon.com/Arduino-UNO-board-DIP-ATmega328P/dp/B006H06TVG)
