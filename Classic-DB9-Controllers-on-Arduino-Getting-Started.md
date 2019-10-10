@@ -1,4 +1,4 @@
-#Known Issues
+# Known Issues
 * On the VIC-20 the right direction of the joystick display flickers.  There is some form of noise on Pin 4 of the controller port.
 # What You Need
 1. [Arduino Uno](http://www.amazon.com/Arduino-UNO-board-DIP-ATmega328P/dp/B006H06TVG)
