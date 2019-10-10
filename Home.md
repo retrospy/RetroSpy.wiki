@@ -53,8 +53,7 @@ To-Do List (in rough priority order):
  - PS/2 Keyboards
  - Dreamcast Keyboard
  - Saturn Keyboard
- - PS 3 & 4
- - Xbox One
+ - Maybe PS 3, Xbox One and PS4
 
 Wishlist:
 
