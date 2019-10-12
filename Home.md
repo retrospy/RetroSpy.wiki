@@ -20,7 +20,7 @@ A fork of [NintendoSpy](https://github.com/jaburns/NintendoSpy), RetroSpy is des
  - SNK Neo Geo [Arcade Sticks and Neo Geo CD controllers](https://github.com/zoggins/RetroSpy/wiki/Neo-Geo-on-Arduino-Getting-Started)
  - SNES [controllers and mice](https://github.com/zoggins/RetroSpy/wiki/RetroSpy-Hardware-Selection)
  - Philips CD-i [IR wireless controllers, wired controllers and mice](https://github.com/zoggins/RetroSpy/wiki/CDi-on-Arduino-Getting-Started)
- - Amiga CD32 [controllers](https://github.com/zoggins/RetroSpy/wiki/Amiga-CD32-on-Teensy-Getting-Started)
+ - Amiga CD32 [controllers](https://github.com/zoggins/RetroSpy/wiki/Amiga-CD32-on-Teensy-Getting-Started) and _COMING SOON_ [keyboards](https://github.com/zoggins/RetroSpy/wiki/PS2 Keyboard-on-Arduino-Getting-Started)
  - 3DO [controllers and mice](https://github.com/zoggins/RetroSpy/wiki/3DO-on-Arduino-Getting-Started)
  - _COMING SOON_ Atari Jaguar [Standard and Pro controllers](https://github.com/zoggins/RetroSpy/wiki/Jaguar-on-Arduino-Getting-Started)
  - Sega Saturn [digital controllers, the 3D Control Pad and the Shuttle Mouse](https://github.com/zoggins/RetroSpy/wiki/Saturn-on-Arduino-Getting-Started)
