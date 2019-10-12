@@ -56,7 +56,7 @@ Once the wiring is done and everything is hooked up to your game system and comp
 
 5. Select File->Open and open the ``firmware.ino`` file from the firmware folder of the unzipped RetroSpy release.
 
-6. Now uncomment any special handling modes needed.
+6. Now uncomment any special handling modes needed, like MODE_LYRA3.
 
 7. Hit the upload button (right pointing arrow) located just under the 'Edit' menu, this will upload and run the software on the Arduino. It should look like the following image. Once successfully uploaded, you won't have to upload software again to the Arduino again unless you want to change controller modes. 
 
