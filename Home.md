@@ -5,14 +5,9 @@
 A fork of [NintendoSpy](https://github.com/jaburns/NintendoSpy), RetroSpy is designed to present controller inputs from a console or computer in a display window.  This allows you to show your controller inputs for things like speedrunning, game tutorials, and more.  You can also convert controller presses into keystrokes to control programs on your computer such as LiveSplit and OBS.  RetroSpy supports the following systems and their regional equivalents:
 
  - Atari 2600 [joysticks](https://github.com/zoggins/RetroSpy/wiki/Classic-DB9-Controllers-on-Arduino-Getting-Started), [driving controllers](https://github.com/zoggins/RetroSpy/wiki/Atari-Driving-Controller-on-Arduino-Getting-Started), [keyboard controllers](https://github.com/zoggins/RetroSpy/wiki/Atari-Keyboard-Controller-on-Arduino-Getting-Started), the [Omega Race booster grip](https://github.com/zoggins/RetroSpy/wiki/Atari-Omega-Race-Booster-Grip-on-Arduino-Getting-Started) and _COMING SOON_ [paddles](https://github.com/zoggins/RetroSpy/wiki/Atari-Paddles-on-Arduino-Getting-Started)
- - Commodore VIC-20 [joysticks](https://github.com/zoggins/RetroSpy/wiki/Classic-DB9-Controllers-on-Arduino-Getting-Started) and _COMING SOON_ [paddles](https://github.com/zoggins/RetroSpy/wiki/Atari-Paddles-on-Arduino-Getting-Started)
  - Mattel Intellivision [controllers](https://github.com/zoggins/RetroSpy/wiki/Intellivision-on-Arduino-Getting-Started)
  - _COMING SOON_ Coleco ColecoVision [controllers and the Super Action Controller](https://github.com/zoggins/RetroSpy/wiki/Coleco-ColecoVision-Controllers-on-Arduino-Getting-Started)
- - Commodore 64 [joysticks](https://github.com/zoggins/RetroSpy/wiki/Classic-DB9-Controllers-on-Arduino-Getting-Started) and _COMING SOON_ [paddles](https://github.com/zoggins/RetroSpy/wiki/Atari-Paddles-on-Arduino-Getting-Started)
  - NES [controllers](https://github.com/zoggins/RetroSpy/wiki/RetroSpy-Hardware-Selection)
- - Commodore Amiga (non-CD32) [joysticks](https://github.com/zoggins/RetroSpy/wiki/Classic-DB9-Controllers-on-Arduino-Getting-Started) and [mice](https://github.com/zoggins/RetroSpy/wiki/Amiga-Mice-on-Arduino-Getting-Started)
- - Commodore Plus/4 [joysticks](https://github.com/zoggins/RetroSpy/wiki/Plus4-on-Arduino-Getting-Started) 
- - Commodore 128 [joysticks](https://github.com/zoggins/RetroSpy/wiki/Classic-DB9-Controllers-on-Arduino-Getting-Started) and _COMING SOON_ [paddles](https://github.com/zoggins/RetroSpy/wiki/Atari-Paddles-on-Arduino-Getting-Started)
  - Sega Master System [controllers](https://github.com/zoggins/RetroSpy/wiki/Classic-DB9-Controllers-on-Arduino-Getting-Started)
  - _COMING SOON_ Atari 7800 [joysticks](https://github.com/zoggins/RetroSpy/wiki/Atari-Omega-Race-Booster-Grip-on-Arduino-Getting-Started) and [paddles](https://github.com/zoggins/RetroSpy/wiki/Atari-Paddles-on-Arduino-Getting-Started)
  - NEC PC Engine/TurboGraphx-16/SuperGrafx [2, 3 and 6-button controllers](https://github.com/zoggins/RetroSpy/wiki/TurboGrafx-16-PC-Engine-on-Arduino-Getting-Started)
@@ -47,10 +42,8 @@ To-Do List (in rough priority order):
  - Amiga Analog Joysticks
  - PC-FX
  - Atari 5200 joysticks
- - PS/2 Keyboards and mice
  - Dreamcast Keyboard
  - Saturn Keyboard
- - Further improve Atari Paddle Support
  - Maybe PS 3, Xbox One and PS4
 
 Wishlist:
@@ -63,7 +56,5 @@ Wishlist:
  - Steel Battalion Xbox Controller
  - Game Cube Keyboard Controller
  - PlayStation Analog Joystick
- - Native Plus/4 joysticks
  - Master System Sports Pad
  - CD-i Trackball
- - Commodore Mice
