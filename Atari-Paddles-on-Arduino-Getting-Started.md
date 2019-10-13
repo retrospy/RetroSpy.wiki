@@ -1,7 +1,7 @@
 # Known Issues
 
-* The display is jittery due to the arcane way the paddles work.  I have done a lot of work to minimize it, but the jitter is very specific to the paddles combined with the machine so its impossible to solve it for all cases.
-* On the VIC-20 one of the paddle button's display flickers.  There is some form of noise on Pin 4 of the controller port.
+* The display can be jittery due to the arcane way the paddles work.  I have done a lot of work to minimize it, but the jitter is very specific to the paddles combined with the machine so its impossible to solve it for all cases.
+* Current you can only spy on 1 paddle at a time.
 
 # What You Need
 1. [Arduino Uno](http://www.amazon.com/Arduino-UNO-board-DIP-ATmega328P/dp/B006H06TVG)
@@ -33,17 +33,33 @@ It is possible to solder jumper wires onto each wire of the extension cable like
 
 2. Hook up the breakout board to to your Arduino according to this pinout.
 
+    **To Spy on Right Paddle**
+  
     | DB9 Pin | Arduino Pin |
     |:-------:|:-------------------:|
     |    1    |    Not Connected    |
     |    2    |    Not Connected    |
-    |    3    |          Digital 4          |
+    |    3    |          Not Connected          |
     |    4    |          Digital 5          |
     |    5    |       Analog 0      |
     |    6    |    Not Connected    |
     |    7    |    Not Connected    |
     |    8    |         GND         |
-    |    9    |       Analog 1      |
+    |    9    |       Not Connected      |
+    
+    **To Spy on the Left Paddle**
+
+    | DB9 Pin | Arduino Pin |
+    |:-------:|:-------------------:|
+    |    1    |    Not Connected    |
+    |    2    |    Not Connected    |
+    |    3    |          Digital 5          |
+    |    4    |           Not Connected          |
+    |    5    |            Not Connected |
+    |    6    |    Not Connected    |
+    |    7    |    Not Connected    |
+    |    8    |         GND         |
+    |    9    |       Analog 0      |
 
 3. Plug the USB cable into the Arduino.
 
@@ -69,13 +85,9 @@ Once the wiring is done and everything is hooked up to your game system and comp
 
 6. Now will likely need to modify the highlighted values below.  There is no scientific way to pick the best values, it comes down to trial and error.
 
-    * **percent_change_required_to_move** is the percentage of change required to move the paddle display.  The lower the number the more jitter the higher the number the less jitter, but you will get less fluid movement in the display.  This number needs to be between 0 and 100.
+    * **nominal_min** is the minimum value the paddle is capable of hitting.  If the display is never hitting all the way left the value needs to be increased.  If its hitting left too soon it needs to be decreased.  The minimum value that can be selected is 0 and the maximum value should be less than **nominal_max**. 
 
-    * **nominal_left_min/nominal_right_min** is the minimum value the left/right paddle is capable of hitting.  If the display is never hitting all the way left the value needs to be increased.  If its hitting left too soon it needs to be decreased.  The minimum value that can be selected is 0 and the maximum value should be less than **nominal_left_max/nominal_right_max**. 
-
-    * **nominal_left_max/nominal_right_max** is the maximum value the left/right paddle is capable of hitting.  If the display is never hitting all the way right the value needs to be decreased.  If its hitting right too soon it needs to be increased.  The maximum value that can be selected is 1023 and the minimum value should be more than **nominal_left_min/nominal_right_min**. 
-
-    * **EMA_al/EMA_ar** is the number of samples to average in order to smooth the signal.  1.0 is absolutely no smoothing.  The larger the number the more smoothing will occur at the cost of latency to the display.
+    * **nominal_max** is the maximum value the paddle is capable of hitting.  If the display is never hitting all the way right the value needs to be decreased.  If its hitting right too soon it needs to be increased.  The maximum value that can be selected is 1023 and the minimum value should be more than **nominal_min**. 
 
     ![](https://raw.githubusercontent.com/zoggins/RetroSpy/master/docs/tutorial-images/paddle_config.png)
 
