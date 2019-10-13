@@ -81,4 +81,4 @@ Once the wiring is done and everything is hooked up to your game system and comp
 
 8. Run ``RetroSpy.exe``.
 
-9. The selection here should be pretty straightforward, select the 'COMX' port that the Arduino is on, select the controller you are using, select a skin, and hit 'Go'. If everything is hooked up correctly you should see your controller and inputs displaying.
+9. The selection here should be pretty straightforward, select the 'COMX' port that the Arduino is on, select the controller you are using, select a skin, and hit 'Go'.  Leave 'COM Port 2' as 'Not Selected'.  If everything is hooked up correctly you should see your controller and inputs displaying.
