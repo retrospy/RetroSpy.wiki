@@ -33,33 +33,17 @@ It is possible to solder jumper wires onto each wire of the extension cable like
 
 2. Hook up the breakout board to to your Arduino according to this pinout.
 
-    **To Spy on Right Paddle**
-  
-    | DB9 Pin | Arduino Pin |
-    |:-------:|:-------------------:|
-    |    1    |    Not Connected    |
-    |    2    |    Not Connected    |
-    |    3    |          Not Connected          |
-    |    4    |          Digital 5          |
-    |    5    |       Analog 0      |
-    |    6    |    Not Connected    |
-    |    7    |    Not Connected    |
-    |    8    |         GND         |
-    |    9    |       Not Connected      |
-    
-    **To Spy on the Left Paddle**
-
-    | DB9 Pin | Arduino Pin |
-    |:-------:|:-------------------:|
-    |    1    |    Not Connected    |
-    |    2    |    Not Connected    |
-    |    3    |          Digital 5          |
-    |    4    |           Not Connected          |
-    |    5    |            Not Connected |
-    |    6    |    Not Connected    |
-    |    7    |    Not Connected    |
-    |    8    |         GND         |
-    |    9    |       Analog 0      |
+    |  DB9 Pin    | For Right Paddle<br>Arduino Pin      | For Left Paddle<br>Arduino Pin        | 
+    |:-------:|:-------------------:|:-------------------:|
+    |    1    |    Not Connected    |    Not Connected    |
+    |    2    |    Not Connected    |    Not Connected    |
+    |    3    |    Not Connected    |    Digital 5        |
+    |    4    |          Digital 5  |    Not Connected    |
+    |    5    |       Analog 0      |    Not Connected    |
+    |    6    |    Not Connected    |    Not Connected    |
+    |    7    |    Not Connected    |    Not Connected    |
+    |    8    |         GND         |      GND            |
+    |    9    |       Not Connected |  Analog 0           |
 
 3. Plug the USB cable into the Arduino.
 
@@ -77,7 +61,7 @@ Once the wiring is done and everything is hooked up to your game system and comp
 
 3. Once installed, open the Arduino software, you should see "Arduino Uno on COMX" at the bottom right corner if everything is working. If not, you may need to restart and/or replug the USB connector.
 
-![](https://raw.githubusercontent.com/zoggins/RetroSpy/master/docs/tutorial-images/readme_images/emptyide.png)
+    ![](https://raw.githubusercontent.com/zoggins/RetroSpy/master/docs/tutorial-images/readme_images/emptyide.png)
 
 4. Download and unzip the [latest release of RetroSpy](https://github.com/zoggins/RetroSpy/releases/latest) somewhere.
 
@@ -93,7 +77,7 @@ Once the wiring is done and everything is hooked up to your game system and comp
 
 7. Hit the upload button (right pointing arrow) located just under the 'Edit' menu, this will upload and run the software on the Arduino. It should look like the following image. Once successfully uploaded, you won't have to upload software again to the Arduino again unless you want to change controller modes. 
 
-![](https://raw.githubusercontent.com/zoggins/RetroSpy/master/docs/tutorial-images/readme_images/upload.png)
+    ![](https://raw.githubusercontent.com/zoggins/RetroSpy/master/docs/tutorial-images/readme_images/upload.png)
 
 8. Run ``RetroSpy.exe``.
 
