@@ -44,10 +44,10 @@ To-Do List (in rough priority order):
  - Atari 5200 joysticks
  - Dreamcast Keyboard
  - Saturn Keyboard
+ - Virtual Boy
  - Maybe PS 3, Xbox One and PS4
 
 Wishlist:
-
  - ColecoVision Roller Controller
  - ColecoVision Steering Wheel
  - Atari 5200 Trackball Controller
