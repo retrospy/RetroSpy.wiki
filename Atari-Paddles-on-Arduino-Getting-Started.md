@@ -1,7 +1,7 @@
 # Known Issues
 
 * The display can be jittery due to the arcane way the paddles work.  I have done a lot of work to minimize it, but the jitter is very specific to the paddles combined with the machine so its impossible to solve it for all cases.
-* Current you can only spy on 1 paddle at a time.
+* With 1 Arduino you can only spy on one paddle at a time.  I haven't written it up yet, but it is possible to monitor both paddles with two Arduinos.
 
 # What You Need
 1. [Arduino Uno](http://www.amazon.com/Arduino-UNO-board-DIP-ATmega328P/dp/B006H06TVG)
