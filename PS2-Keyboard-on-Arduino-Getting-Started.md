@@ -1,3 +1,5 @@
+# Known Issues
+1. The PS/2 implementation is very simple.  It doesn't correctly handle data coming back from the computer, so your mileage may vary if you try to use it for anything other than the Lyra 3 adapter on the CD32.
 # What You Need
 1. [Arduino Uno](http://www.amazon.com/Arduino-UNO-board-DIP-ATmega328P/dp/B006H06TVG)
 2. [USB cable](http://www.amazon.com/AmazonBasics-Hi-Speed-A-Male-B-Male-Meters/dp/B001TH7GUA/) to connect the Arduino to your computer
