@@ -8,7 +8,7 @@ A fork of [NintendoSpy](https://github.com/jaburns/NintendoSpy), RetroSpy is des
  - [Mattel Intellivision](https://github.com/zoggins/RetroSpy/wiki/Intellivision-on-Arduino-Getting-Started)
  - _COMING SOON_ Coleco ColecoVision [standard and Super Action controllers](https://github.com/zoggins/RetroSpy/wiki/Coleco-ColecoVision-Controllers-on-Arduino-Getting-Started)
  - [NES](https://github.com/zoggins/RetroSpy/wiki/RetroSpy-Hardware-Selection)
- - [Sega Master System](https://github.com/zoggins/RetroSpy/wiki/Classic-DB9-Controllers-on-Arduino-Getting-Started)
+ - [Sega Master System](https://github.com/zoggins/RetroSpy/wiki/SMS-Controllers-on-Arduino-Getting-Started)
  - _COMING SOON_ Atari 7800 [joysticks](https://github.com/zoggins/RetroSpy/wiki/Atari-Omega-Race-Booster-Grip-on-Arduino-Getting-Started) and [paddles](https://github.com/zoggins/RetroSpy/wiki/Atari-Paddles-on-Arduino-Getting-Started)
  - NEC PC Engine/TurboGraphx-16/SuperGrafx [2, 3 and 6-button controllers](https://github.com/zoggins/RetroSpy/wiki/TurboGrafx-16-PC-Engine-on-Arduino-Getting-Started)
  - Sega Genesis [3/6-button controllers and the Mega Mouse](https://github.com/zoggins/RetroSpy/wiki/Genesis-on-Arduino-Getting-Started)
