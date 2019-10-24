@@ -56,7 +56,7 @@ This is the most time consuming piece, especially if you have never done any wir
 
 ## Hooking it up
 
-1. Hook up the newly spliced extension cable to your Arduino according to this pinout.
+1. Hook up the newly spliced extension cable to your Arduino according to this pinout.  Some controller extension cables will not have wires for Zp.LS and Zp.TP.  This is fine for spying on controllers, but you will not be able to use the cable to spy on the PowerPad or Zapper if I ever get around to supporting them.
 
 |   NES   | Arduino Digital Pin |
 |:-------:|:-------------------:|
