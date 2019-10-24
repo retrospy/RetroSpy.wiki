@@ -15,6 +15,8 @@
 * Xbox currently requires RetroSpy to be closed and reopened after loading a game from the dashboard.
 * Xbox 360 requires a specific startup sequence to correctly work, which is outlined later.
 * Some Non-Pro Switch controllers do not seem to work 100% of the time.  Closing and restarting RetroSpy will usually get them connected if you encounter a problem.
+* Connecting to the PS3 is a bit tricky, sometimes it takes a few tries.
+* 8BitDo SN30 Pro USB (not the Pro+) has issues and will likely not work correctly.  I am currently working this.
 
 # Choosing Your Hardware
 There are two hardware solutions for using RetroSpy with USB-based controllers/consoles.  Each has its own pros and cons.
