@@ -2,6 +2,8 @@
 
 * Microsoft Xbox
 * Microsoft Xbox 360
+* _COMING SOON_ PlayStation 3
+* _COMING SOON_ PlayStation 4
 * Nintendo Switch
 * Sony PlayStation Classic
 * The C64 Mini
