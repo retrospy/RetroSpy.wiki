@@ -21,7 +21,7 @@ Open RetroSpy.exe.
 1. Select `Nintendo Switch` from the dropdown box.
 2. Enter your board's IP in the `Hostname` field.
 3. Hit `Go!`
-4. Wait a second for everything to connect.
+4. Wait a second for everything to connect.  This can take 15-20 seconds.
 5. Success!
 
 ![](https://github.com/zoggins/RetroSpy/blob/master/docs/tutorial-images/retrospy-switch.PNG)
