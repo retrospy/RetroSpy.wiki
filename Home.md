@@ -37,12 +37,12 @@ A fork of [NintendoSpy](https://github.com/jaburns/NintendoSpy), RetroSpy is des
 
 ## Seventh Generation
  - Microsoft Xbox 360 [wired controllers](https://github.com/zoggins/RetroSpy/wiki/RetroSpy-USB-based-Controller-Getting-Started)
- - _COMING SOON_ [PlayStation 3](https://github.com/zoggins/RetroSpy/wiki/RetroSpy-USB-based-Controller-Getting-Started)
+ - [PlayStation 3](https://github.com/zoggins/RetroSpy/wiki/RetroSpy-USB-based-Controller-Getting-Started)
  - Nintendo Wii [extension controllers](https://github.com/zoggins/RetroSpy/wiki/Wii-on-Teensy-Getting-Started)
 
 ## Eigth Generation
  - Nintendo Wii U [extension controllers](https://github.com/zoggins/RetroSpy/wiki/Wii-on-Teensy-Getting-Started) 
- - _COMING SOON_ [PlayStation 4](https://github.com/zoggins/RetroSpy/wiki/RetroSpy-USB-based-Controller-Getting-Started)
+ - [PlayStation 4](https://github.com/zoggins/RetroSpy/wiki/RetroSpy-USB-based-Controller-Getting-Started)
  - Nintendo Switch [wired controllers](https://github.com/zoggins/RetroSpy/wiki/RetroSpy-USB-based-Controller-Getting-Started)
 
 ## Classic/Mini Consoles
