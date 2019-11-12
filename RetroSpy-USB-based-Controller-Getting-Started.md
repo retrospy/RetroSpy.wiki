@@ -2,8 +2,8 @@
 
 * Microsoft Xbox
 * Microsoft Xbox 360
-* _COMING SOON_ PlayStation 3
-* _COMING SOON_ PlayStation 4
+* PlayStation 3
+* PlayStation 4
 * Nintendo Switch
 * Sony PlayStation Classic
 * The C64 Mini
@@ -16,7 +16,7 @@
 * Xbox 360 requires a specific startup sequence to correctly work, which is outlined later.
 * Some Non-Pro Switch controllers do not seem to work 100% of the time.  Closing and restarting RetroSpy will usually get them connected if you encounter a problem.
 * Connecting to the PS3 is a bit tricky, sometimes it takes a few tries.
-* 8BitDo SN30 Pro USB (not the Pro+) has issues and will likely not work correctly.  I am currently working this.
+* The 'Y' button must be held down when powering on, or connecting, an 8BitDo SN30 Pro USB in order for it to be recognized by the Switch.
 
 # Choosing Your Hardware
 There are two hardware solutions for using RetroSpy with USB-based controllers/consoles.  Each has its own pros and cons.
