@@ -1,7 +1,7 @@
 # Known Issues
 
 * Some Non-Pro Switch controllers do not seem to work 100% of the time.  Closing and restarting RetroSpy will usually get them connected if you encounter a problem.
-* 8BitDo SN30 Pro USB (not the Pro+) has issues and will likely not work correctly.  I am currently working this.
+* * The 'Y' button must be held down when powering on, or connecting, an 8BitDo SN30 Pro USB (not the Pro+) in order for it to be recognized by the Switch.
 
 # Step 0: Enable Pro Controller Wired Communication
 
