@@ -40,7 +40,7 @@ It is possible to solder jumper wires onto each wire of the extension cable like
 ### Wired
 
 1.  Connect the controller to one end of the breakout board and the 8-Pin Mini-DIN Serial cable to both the CD-i and the other end of the breakout board.
-2.  Connect CD-i controller Pin 2 to Arduino Pin 9 and Pin 5 to Arduino GND.  **NOTE**: The breakout board I used had the pins labeled wrong.  Pin 2 was actually marked as Pin 8 and Pin 5 was marked as Pin 1, so you may need to verify which pin is which.
+2.  Connect CD-i controller Pin 2 to Arduino Pin 9 and Pin 5 to Arduino GND.  **NOTE**: The breakout board I linked above has Pin 2 marked as Pin 9 and Pin 5 was marked as Pin 2, if you are using the same breakout board connect Pin 9 and Pin 2 of the breakout board to Pin 9 and GND of the Arduino.
 
 ## Software and Setup
 
