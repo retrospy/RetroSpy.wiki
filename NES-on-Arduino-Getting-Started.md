@@ -65,8 +65,8 @@ This is the most time consuming piece, especially if you have never done any wir
 |  Latch  |          3          |
 |   Data  |          4          |
 |   5V    |    Not Connected    |
-|  Zp.LS  |    2    |
-|  Zp.TP  |    5    |
+|  D3  |    2    |
+|  D4  |    5    |
 
 2. Plug the controller into the controller extension cable.
 
