@@ -13,6 +13,7 @@ A fork of [NintendoSpy](https://github.com/jaburns/NintendoSpy), RetroSpy is des
  - [NES](https://github.com/zoggins/RetroSpy/wiki/RetroSpy-Hardware-Selection)
  - Atari 7800 [joysticks](https://github.com/zoggins/RetroSpy/wiki/Atari-Omega-Race-Booster-Grip-on-Arduino-Getting-Started) and [paddles](https://github.com/zoggins/RetroSpy/wiki/Atari-Paddles-on-Arduino-Getting-Started)
  - [Sega Master System](https://github.com/zoggins/RetroSpy/wiki/SMS-Controllers-on-Arduino-Getting-Started)
+ - [Commodore 64 Games System](https://github.com/zoggins/RetroSpy/wiki/Classic-DB9-Controllers-on-Arduino-Getting-Started)
 
 ## Fourth Generation
  - NEC PC Engine/TurboGraphx-16/SuperGrafx [2, 3 and 6-button controllers](https://github.com/zoggins/RetroSpy/wiki/TurboGrafx-16-PC-Engine-on-Arduino-Getting-Started)
