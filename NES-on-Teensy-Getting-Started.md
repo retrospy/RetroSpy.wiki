@@ -58,7 +58,7 @@ This is the most time consuming piece, especially if you have never done any wir
 
 ## Hooking it up
 
-1. Hook up the newly spliced extension cable to your Arduino according to this pinout.  Some controller extension cables will not have wires for Zp.LS and Zp.TP.  This is fine for spying on controllers, but you will not be able to use the cable to spy on the PowerPad.
+1. Hook up the newly spliced extension cable to your Arduino according to this pinout.  Some controller extension cables will not have wires for D3 and D4.  This is fine for spying on controllers, but you will not be able to use the cable to spy on the PowerPad.
 
 |   NES   | Teensy Digital Pin |
 |:-------:|:-------------------:|
@@ -67,8 +67,8 @@ This is the most time consuming piece, especially if you have never done any wir
 |  Latch  |          8          |
 |   Data  |          6          |
 |   5V    |    Not Connected    |
-|  Zp.LS  |    7    |
-|  Zp.TP  |    20    |
+|  D3  |    7    |
+|  D4  |    20    |
 
 2. Plug the controller into the controller extension cable.
 
