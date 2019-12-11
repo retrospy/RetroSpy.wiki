@@ -1,6 +1,6 @@
 # What You Need
-1. [Arduino Uno](http://www.amazon.com/Arduino-UNO-board-DIP-ATmega328P/dp/B006H06TVG)
-2. [USB cable](http://www.amazon.com/AmazonBasics-Hi-Speed-A-Male-B-Male-Meters/dp/B001TH7GUA/) to connect the Arduino to your computer
+1. [Teensy 3.5 with Pins](https://www.amazon.com/PJRC-Teensy-3-5-with-pins/dp/B072MZW2KZ/ref=sr_1_cc_1?s=aps&ie=UTF8&qid=1550771504&sr=1-1-catcorr&keywords=teensy+3.5+pins)
+2. [USB cable](https://www.amazon.com/Staging-Product-Not-Retail-Sale/dp/B0741WGQ36/ref=sr_1_1_sspa?s=electronics&ie=UTF8&qid=1548799929&sr=1-1-spons&keywords=micro+USB+cable&psc=1) to connect the Teensy to your computer
 3. [Atari/Genesis Controller extension cable](https://www.amazon.com/Retro-Bit-Sega-Genesis-Controller-Extension-Cable/dp/B0089ZLXHW)
 4. [DB9 Male Breakout Board to Screw Terminals](https://www.amazon.com/gp/product/B00CLTP2O2/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1)
 5. [DB9 Male to 2 Female Splitter](https://www.amazon.com/gp/product/B007F2E188/ref=oh_aui_detailpage_o08_s00?ie=UTF8&psc=1)
@@ -31,15 +31,15 @@ It is possible to solder jumper wires onto each wire of the extension cable like
 
 |  DB9 Pin | Teensy Digital Pin |
 |:--------:|:-------------------:|
-|     1    |          8          |
-|     2    |          2          |
-|     3    |          3          |
-|     4    |  		  4          |
-|     5    |          5          |
-|     6    |          6          |
+|     1    |          16          |
+|     2    |          7          |
+|     3    |          8          |
+|     4    |  		  6          |
+|     5    |          20          |
+|     6    |           21        |
 |     7    |           Not Connected          |
 |     8    |         GND         |
-|     9    |          7          |
+|     9    |          5          |
 
 3. Plug the controller into the controller extension cable.
 
