@@ -8,6 +8,7 @@ A fork of [NintendoSpy](https://github.com/jaburns/NintendoSpy), RetroSpy is des
 * Atari 2600 [joysticks](https://github.com/zoggins/RetroSpy/wiki/Classic-DB9-Controllers-on-Arduino-Getting-Started), [driving controllers](https://github.com/zoggins/RetroSpy/wiki/Atari-Driving-Controller-on-Arduino-Getting-Started), [keyboard controllers](https://github.com/zoggins/RetroSpy/wiki/Atari-Keyboard-Controller-on-Arduino-Getting-Started), the [Omega Race booster grip](https://github.com/zoggins/RetroSpy/wiki/Atari-Omega-Race-Booster-Grip-on-Arduino-Getting-Started) and [paddles](https://github.com/zoggins/RetroSpy/wiki/Atari-Paddles-on-Arduino-Getting-Started)
 * [Mattel Intellivision](https://github.com/zoggins/RetroSpy/wiki/Intellivision-on-Arduino-Getting-Started)
 * Coleco ColecoVision [standard and Super Action controllers](https://github.com/zoggins/RetroSpy/wiki/Coleco-ColecoVision-Controllers-on-Arduino-Getting-Started)
+* [Atari 5200](https://github.com/zoggins/RetroSpy/wiki/Atari-5200-Joysticks-on-Arduino-Getting-Started)
 
 ## Third Generation
  - [NES](https://github.com/zoggins/RetroSpy/wiki/RetroSpy-Hardware-Selection)
