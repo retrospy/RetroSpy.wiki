@@ -30,6 +30,7 @@ A fork of [NintendoSpy](https://github.com/jaburns/NintendoSpy), RetroSpy is des
  - Sega Saturn [digital controllers, the 3D Control Pad and the Shuttle Mouse](https://github.com/zoggins/RetroSpy/wiki/Saturn-on-Arduino-Getting-Started)
  - Sony PlayStation [digital controllers, dual analog controllers, DualShock 1/2 controllers and mice](https://github.com/zoggins/RetroSpy/wiki/Playstation-1-&-2-on-Arduino-Getting-Started)
  - [NEC PC-FX](https://github.com/zoggins/RetroSpy/wiki/PC-FX-on-Arduino-Getting-Started)
+ - [Bandai Pippin](https://github.com/zoggins/RetroSpy/wiki/Pippin-on-Arduino-Getting-Started)
  - Nintendo 64 [controllers and mice](https://github.com/zoggins/RetroSpy/wiki/RetroSpy-Hardware-Selection)
 
 ## Sixth Generation
