@@ -33,7 +33,7 @@ This is the most time consuming piece, especially if you have never done any wir
 
 4. Next you will need to use a digital multimeter or continuity tester to figure out which pin on your controller plugin goes to which wire in the extension cable, make sure to write down your findings.  Do NOT trust the color of the wires, the colors will vary from cable to cable.
 
-5. For the PC-FX you need to splice the Data (pin 2), Clock (pin 6), Latch (pin 4) and GND (pin 5) lines based on this pinout.  If you want support for the Power Pad you also need to splice D3 and D4.
+5. For the PC-FX you need to splice the Data (pin 2), Clock (pin 6), Latch (pin 4) and GND (pin 5) lines based on this pinout.
 
 ![](https://raw.githubusercontent.com/zoggins/RetroSpy/master/docs/tutorial-images/pcfx-pinout.png) 
 
@@ -69,7 +69,7 @@ This is the most time consuming piece, especially if you have never done any wir
 
 2. Plug the controller into the controller extension cable.
 
-3. Plug the controller extension cable into the NES.
+3. Plug the controller extension cable into the PC-FX.
 
 4. Plug the USB cable into the Arduino.
 
