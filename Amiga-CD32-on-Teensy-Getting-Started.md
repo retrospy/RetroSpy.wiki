@@ -55,7 +55,7 @@ It is possible to solder jumper wires onto each wire of the extension cable like
 
 Once the wiring is done and everything is hooked up to your game system and computer, now for the easy part.
 
-1. Plug in the USB cable to your Arduino and PC.
+1. Plug in the USB cable to your Teensy and PC.
 
 2. Install the [latest Arduino software](http://arduino.cc/en/Main/Software), download the Windows Installer option.
 
