@@ -69,13 +69,13 @@ A fork of [NintendoSpy](https://github.com/jaburns/NintendoSpy), RetroSpy is des
  - PC-FX controllers
  - CDTV Keyboard, Mouse and Joystick
  - CD32 keyboard
- - CD-i Keyboard and Trackball
 
 ## To-Do List
  - TurboGrafx-16 Mini (when its released)
  - NEOGEO Arcade Stick Pro (when its released)
  - Dreamcast Keyboard
  - Saturn Keyboard
+ - CD-i Keyboard and Trackball
  - Virtual Boy
  - Xbox One
 
