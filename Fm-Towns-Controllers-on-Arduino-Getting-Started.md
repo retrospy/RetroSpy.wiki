@@ -38,7 +38,7 @@ It is possible to solder jumper wires onto each wire of the extension cable like
 |    6    |          7          |
 |    7    |    8    |
 |    8    |    9    |
-|    9    |          10          |
+|    9    |          GND         |
 
 3. Plug the USB cable into the Arduino.
 
