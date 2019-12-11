@@ -38,7 +38,7 @@ This is the most time consuming piece, especially if you have never done any wir
 
 5. For the FM Towns Marty keyboard you need to splice the Data (pin ?) and GND (pin ?) lines based on this pinout.
 
-![](https://raw.githubusercontent.com/zoggins/RetroSpy/master/docs/tutorial-images/pcfx-pinout.png) 
+![](https://raw.githubusercontent.com/zoggins/RetroSpy/master/docs/tutorial-images/marty_keyboard.jpg) 
 
 6. Figure out the length you need between your controller cable/Teensy and cut and strip a wire for each wire you are going to splice into.
 
