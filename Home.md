@@ -23,7 +23,7 @@ A fork of [NintendoSpy](https://github.com/jaburns/NintendoSpy), RetroSpy is des
  - Philips CD-i [IR wireless controllers, wired controllers and mice](https://github.com/zoggins/RetroSpy/wiki/CDi-on-Arduino-Getting-Started)
 
 ## Fifth Generation
- - Amiga CD32 [controllers](https://github.com/zoggins/RetroSpy/wiki/Amiga-CD32-on-Teensy-Getting-Started), [analog joysticks](https://github.com/zoggins/RetroSpy/wiki/Amiga-Analog-Joysticks-on-Arduino), [mice](https://github.com/zoggins/RetroSpy/wiki/Amiga-Mice-on-Arduino-Getting-Started) [classic Atari-style joysticks](https://github.com/zoggins/RetroSpy/wiki/Classic-DB9-Controllers-on-Arduino-Getting-Started) and [keyboards](https://github.com/zoggins/RetroSpy/wiki/CD32-Keyboard-on-Arduino-Getting-Started)
+ - Amiga CD32 [controllers](https://github.com/zoggins/RetroSpy/wiki/Amiga-CD32-on-Teensy-Getting-Started), [analog joysticks](https://github.com/zoggins/RetroSpy/wiki/Amiga-Analog-Joysticks-on-Arduino), [mice], (https://github.com/zoggins/RetroSpy/wiki/Amiga-Mice-on-Arduino-Getting-Started) [classic Atari-style joysticks](https://github.com/zoggins/RetroSpy/wiki/Classic-DB9-Controllers-on-Arduino-Getting-Started) and [keyboards](https://github.com/zoggins/RetroSpy/wiki/CD32-Keyboard-on-Arduino-Getting-Started)
  - 3DO [controllers and mice](https://github.com/zoggins/RetroSpy/wiki/3DO-on-Arduino-Getting-Started)
  - Atari Jaguar [Standard and Pro controllers](https://github.com/zoggins/RetroSpy/wiki/Jaguar-on-Arduino-Getting-Started)
  - Sega Saturn [digital controllers, the 3D Control Pad and the Shuttle Mouse](https://github.com/zoggins/RetroSpy/wiki/Saturn-on-Arduino-Getting-Started)
