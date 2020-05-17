@@ -63,7 +63,7 @@ This is the most time consuming piece, especially if you have never done any wir
 |   GCN   | Arduino Digital Pin |
 |:-------:|:-------------------:|
 |   5V    |    Not Connected    |
-|   Data  |          5          |
+|   Data  |          20          |
 |   GND   |         GND         |
 |   3.3V  |    Not Connected    |
 
