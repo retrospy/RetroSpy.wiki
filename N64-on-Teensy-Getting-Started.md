@@ -63,7 +63,7 @@ This is the most time consuming piece, especially if you have never done any wir
 |   N64   | Arduino Digital Pin |
 |:-------:|:-------------------:|
 |  3.3V   |    Not Connected    |
-|   Data  |          2          |
+|   Data  |          7          |
 |   GND   |         GND         |
 
 2. Plug the controller into the controller extension cable.
