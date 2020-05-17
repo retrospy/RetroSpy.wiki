@@ -59,6 +59,9 @@ A fork of [NintendoSpy](https://github.com/jaburns/NintendoSpy), RetroSpy is des
  - [SNK Neo Geo Mini](https://github.com/zoggins/RetroSpy/wiki/RetroSpy-USB-based-Controller-Getting-Started)
  - [Sega Genesis Mini](https://github.com/zoggins/RetroSpy/wiki/RetroSpy-USB-based-Controller-Getting-Started)
 
+## "Emulation"
+ - [MiSTer USB controllers](https://github.com/zoggins/RetroSpy/wiki/MiSTer-Getting-Started)
+
 ## To-Do List
  - TurboGrafx-16 Mini (when its released)
  - NEOGEO Arcade Stick Pro
@@ -77,3 +80,4 @@ A fork of [NintendoSpy](https://github.com/jaburns/NintendoSpy), RetroSpy is des
  - PlayStation Analog Joystick
  - Master System Sports Pad
  - CDTV Trackball
+ - CD-i Thumbstick controller
