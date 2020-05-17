@@ -33,6 +33,7 @@ There are two hardware solutions for using RetroSpy with non-USB-based controlle
 ## Option 2: Teensy 3.5
 ### Supported Systems
  * [NES](https://github.com/zoggins/RetroSpy/wiki/NES-on-Teensy-Getting-Started)
+ * [Sega Genesis](https://github.com/zoggins/RetroSpy/wiki/Genesis-on-Teensy-Getting-Started)
  * [SNES](https://github.com/zoggins/RetroSpy/wiki/SNES-on-Teensy-Getting-Started)
  * [Nintendo 64](https://github.com/zoggins/RetroSpy/wiki/N64-on-Teensy-Getting-Started)
  * [GameCube](https://github.com/zoggins/RetroSpy/wiki/GameCube-on-Teensy-Getting-Started)
