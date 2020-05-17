@@ -62,7 +62,7 @@ Once the wiring is done and everything is hooked up to your game system and comp
 
 5. Select File->Open and open the ``firmware.ino`` file from the firmware folder of the unzipped RetroSpy release.
 
-6. Now uncomment the option for `MODE_CLASSIC`. Note that `MODE_SNES` is uncommented in this image. 
+6. Now uncomment the option for `MODE_SMS`. Note that `MODE_SNES` is uncommented in this image. 
 
 ![](https://raw.githubusercontent.com/zoggins/RetroSpy/master/docs/tutorial-images/readme_images/uncomment.png)
 
