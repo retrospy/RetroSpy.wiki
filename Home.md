@@ -59,23 +59,12 @@ A fork of [NintendoSpy](https://github.com/jaburns/NintendoSpy), RetroSpy is des
  - [SNK Neo Geo Mini](https://github.com/zoggins/RetroSpy/wiki/RetroSpy-USB-based-Controller-Getting-Started)
  - [Sega Genesis Mini](https://github.com/zoggins/RetroSpy/wiki/RetroSpy-USB-based-Controller-Getting-Started)
 
-## Next Release
- - NES Power Pad
- - Amiga Analog Joysticks
- - Atari 5200 joysticks
- - Commodore CDTV IR
- - Apple Pippin controllers
- - FM Towns Marty controllers, keyboards & mice
- - PC-FX controllers
- - CDTV Keyboard, Mouse and Joystick
- - CD32 keyboard
-
 ## To-Do List
  - TurboGrafx-16 Mini (when its released)
- - NEOGEO Arcade Stick Pro (when its released)
+ - NEOGEO Arcade Stick Pro
+ - CD-i Keyboard and Trackball
  - Dreamcast Keyboard
  - Saturn Keyboard
- - CD-i Keyboard and Trackball
  - Virtual Boy
  - Xbox One
 
