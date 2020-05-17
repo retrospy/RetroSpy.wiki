@@ -32,17 +32,17 @@ It is possible to solder jumper wires onto each wire of the extension cable like
 
 2. Hook up the breakout board to to your Teensy according to this pinout.
 
-| DB9 Pin | Arduino Digital Pin |
+| DB9 Pin | Teensy Digital Pin |
 |:-------:|:-------------------:|
-|    1    |          2          |
-|    2    |          3          |
-|    3    |          4          |
-|    4    |          5          |
+|    1    |          7          |
+|    2    |          8          |
+|    3    |          6          |
+|    4    |          20          |
 |    5    |    Not Connected    |
-|    6    |          6          |
-|    7    |          8          |
+|    6    |          21          |
+|    7    |          16          |
 |    8    |    GND    |
-|    9    |          7          |
+|    9    |         5          |
 
 3. Plug the USB cable into the Teensy.
 
